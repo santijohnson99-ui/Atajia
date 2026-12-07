@@ -13,14 +13,17 @@ const posts = (await getPublished()).filter((p) => p.data.section === section);
 ---
 <Base title={info.name} description={info.desc}>
   <div class="wrap">
-    <section class="hero" style="padding-bottom:16px">
+    <section class="hero compact">
       <h1>{info.name}</h1>
       <p>{info.desc}</p>
     </section>
     {posts.length ? (
-      <div class="posts" style="padding-top:24px">{posts.map((p) => <PostCard post={p} />)}</div>
+      <>
+        <h2 class="sr-only">Guías de {info.name}</h2>
+        <div class="posts spaced">{posts.map((p) => <PostCard post={p} />)}</div>
+      </>
     ) : (
-      <div class="empty" style="margin-top:24px">Aún no hay guías en esta sección. Estamos en ello.</div>
+      <div class="empty spaced">Aún no hay guías en esta sección. Estamos en ello.</div>
     )}
   </div>
 </Base>

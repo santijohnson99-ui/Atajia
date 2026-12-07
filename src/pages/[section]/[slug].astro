@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import PostCard from '../../components/PostCard.astro';
 import { render } from 'astro:content';
 import { SITE, SECTIONS } from '../../consts';
 import { getPublished, fmtDate } from '../../lib/posts';
@@ -13,7 +14,11 @@ export async function getStaticPaths() {
 }
 const { post } = Astro.props;
 const { title, description, section, pubDate, updatedDate } = post.data;
-const { Content } = await render(post);
+const { Content, headings } = await render(post);
+const toc = headings.filter((h) => h.depth === 2);
+const related = (await getPublished())
+  .filter((p) => p.id !== post.id && p.data.section === section)
+  .slice(0, 3);
 const url = `${SITE.url}/${section}/${post.id}`;
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -31,13 +36,31 @@ const jsonLd = {
   <script type="application/ld+json" slot="head" set:html={JSON.stringify(jsonLd)} />
   <div class="read">
     <article class="post">
-      <div class="crumbs"><a href="/">Inicio</a> › <a href={`/${section}`}>{SECTIONS[section].name}</a></div>
+      <nav class="crumbs" aria-label="Miga de pan">
+        <ol>
+          <li><a href="/">Inicio</a></li>
+          <li><a href={`/${section}`}>{SECTIONS[section].name}</a></li>
+        </ol>
+      </nav>
       <h1>{title}</h1>
       <div class="meta">
         Por {SITE.author} · <time datetime={pubDate.toISOString()}>{fmtDate(pubDate)}</time>
         {updatedDate && <> · Actualizado el {fmtDate(updatedDate)}</>}
       </div>
+      {toc.length >= 4 && (
+        <nav class="toc" aria-labelledby="toc-title">
+          <h2 id="toc-title">En esta guía</h2>
+          <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+        </nav>
+      )}
       <Content />
     </article>
+    {related.length > 0 && (
+      <aside class="related" aria-labelledby="related-title">
+        <h2 id="related-title">Sigue leyendo en {SECTIONS[section].name}</h2>
+        <div class="posts">{related.map((p) => <PostCard post={p} />)}</div>
+        <p class="more end"><a href={`/${section}`}>Ver todas las guías de {SECTIONS[section].name}</a></p>
+      </aside>
+    )}
   </div>
 </Base>

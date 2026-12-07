@@ -38,15 +38,17 @@ const canonical = new URL(Astro.url.pathname, SITE.url).href;
     <slot name="head" />
   </head>
   <body>
+    <a class="skip" href="#contenido">Saltar al contenido</a>
+    <CookieBanner />
     <header class="site">
       <div class="wrap">
-        <a class="logo" href="/">atajia<span>.</span></a>
+        <a class="logo" href="/" aria-label="Atajia, ir al inicio">atajia<span aria-hidden="true">.</span></a>
         <nav class="main" aria-label="Principal">
           {Object.entries(SECTIONS).map(([key, s]) => <a href={`/${key}`}>{s.name}</a>)}
         </nav>
       </div>
     </header>
-    <main><slot /></main>
+    <main id="contenido" tabindex="-1"><slot /></main>
     <footer class="site">
       <div class="wrap">
         <div>© {new Date().getFullYear()} {SITE.name}. Hecho para ahorrarte tiempo.</div>
@@ -59,6 +61,5 @@ const canonical = new URL(Astro.url.pathname, SITE.url).href;
         </div>
       </div>
     </footer>
-    <CookieBanner />
   </body>
 </html>
