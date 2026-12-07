@@ -11,7 +11,7 @@ Blog en español (España) monetizado con Google AdSense. Lo opera Claude con re
 - Correo: Cloudflare Email Routing, hola@atajia.es reenvía a la cuenta Gmail del dueño (destino verificado). MX, SPF y DKIM publicados; catch-all desactivado. Sin DMARC todavía.
 - Publicación programada: `.github/workflows/deploy.yml` se ejecuta cada día a las 05:00 UTC y hace POST al Deploy Hook `github-cron-diario` del proyecto, guardado en el secreto de GitHub `CF_DEPLOY_HOOK` (probado a mano el 7 dic 2026: funciona). También se puede lanzar a mano desde la pestaña Actions.
 - Google Search Console: propiedad de dominio verificada (registro TXT en DNS) y sitemap enviado: https://atajia.es/sitemap-index.xml
-- 30 artículos publicados (todos `draft: false`, revisados y aprobados por el dueño).
+- 30 artículos publicados (todos `draft: false`, revisados y aprobados por el dueño). 3 más aprobados y programados: modo estudio de ChatGPT (9 dic), reclamar al banco el dinero de un fraude (11 dic) y deducir suscripciones de IA siendo autónomo (14 dic).
 - AdSense: NO solicitado todavía. `adsenseId` vacío en `src/consts.ts` y `ads.txt` con marcador.
 
 ## Decisiones tomadas
