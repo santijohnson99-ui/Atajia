@@ -24,7 +24,8 @@ Blog en español (España) monetizado con Google AdSense. Lo opera Claude con re
 ## Stack
 Astro 5 estático: content collections (glob loader + zod), @astrojs/sitemap, @astrojs/rss. Artículos en `src/content/posts/*.md`.
 
-Frontmatter: `title`, `description` (máx. 170 caracteres), `section` (estudiantes | negocios | dia-a-dia), `pubDate`, `updatedDate?`, `draft` (por defecto true).
+Frontmatter: `title`, `seoTitle?` (máx. 60; título para Google si `title` pasa de 60), `description` (máx. 170 caracteres), `section` (estudiantes | negocios | dia-a-dia), `pubDate`, `updatedDate?`, `draft` (por defecto true).
+URLs sin barra final: `build.format: 'file'` en `astro.config.mjs` (Cloudflare Pages sirve `/seccion/slug` con 200; no cambiarlo o volverán las redirecciones 308). Cada artículo nuevo debe llevar 2-4 enlaces internos en el texto a guías relacionadas.
 `getPublished()` (src/lib/posts.ts) muestra solo `!draft && pubDate <= ahora`. Una fecha futura programa la publicación; el workflow diario reconstruye la web para que salga ese día.
 
 Archivos clave: `src/consts.ts` (SITE, SECTIONS con colores, y FEATURED/QUICK: guías elegidas para la portada), `src/components/Search.astro` (buscador; índice en `src/pages/buscar.json.ts`), `src/components/GuideCard.astro`, `src/content.config.ts`, `src/layouts/Base.astro`, `src/components/CookieBanner.astro` (carga el script de AdSense solo tras consentimiento y si `adsenseId` está definido), páginas legales (privacidad, cookies, aviso-legal), `public/robots.txt`, `public/ads.txt`.
