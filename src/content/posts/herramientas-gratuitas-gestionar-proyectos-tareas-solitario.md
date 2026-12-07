@@ -20,7 +20,7 @@ Los planes gratuitos cambian a menudo. Los datos de la tabla proceden de las pá
 | Notion | Almacenamiento de bloques limitado, archivos de hasta 5 MB, historial de páginas de 7 días y hasta 10 invitados externos | Notas, documentos y tareas en un solo sitio |
 | ClickUp (Free Forever) | Tareas y subtareas ilimitadas, 60 MB de almacenamiento, vistas de lista, tablero, calendario y tabla, 100 acciones de automatización al mes y 5 reglas activas; sin IA incluida | Quien quiere muchas opciones sin pagar |
 | Todoist (plan Beginner) | 5 proyectos personales, 3 filtros personalizados, archivos de 5 MB y 1 semana de historial | Listas de tareas con fechas y prioridades |
-| Microsoft To Do | Listas, vista Mi día, recordatorios y listas compartidas; permite convertir en tarea un correo marcado de Outlook | Quien ya vive en el ecosistema Microsoft |
+| Microsoft To Do | Listas, vista Mi día, recordatorios y listas compartidas; permite convertir en tarea [un correo marcado de Outlook](/negocios/organizar-correo-bandeja-de-entrada-clientes) | Quien ya vive en el ecosistema Microsoft |
 | Google Tasks | Tareas con subtareas y fechas, sincronizadas entre dispositivos, con panel lateral en Gmail, Calendar, Docs y otras apps de Google | Quien ya vive en el ecosistema Google |
 
 Cómo leer la tabla:

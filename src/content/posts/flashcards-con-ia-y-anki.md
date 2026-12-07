@@ -7,7 +7,7 @@ pubDate: 2026-12-07
 draft: false
 ---
 
-Para crear flashcards con IA, pega tus apuntes en un asistente, pídele tarjetas de pregunta y respuesta con un formato fijo, revisa cada una contra tu material y pásalas a una aplicación de repaso espaciado como Anki. La IA te ahorra el trabajo de redactar; el aprendizaje llega al repasar las tarjetas de memoria, poco a poco y a lo largo de los días, no al generarlas.
+Para crear flashcards con IA, pega tus [apuntes](/estudiantes/herramientas-gratuitas-apuntes-clase) en un asistente, pídele tarjetas de pregunta y respuesta con un formato fijo, revisa cada una contra tu material y pásalas a una aplicación de repaso espaciado como Anki. La IA te ahorra el trabajo de redactar; el aprendizaje llega al repasar las tarjetas de memoria, poco a poco y a lo largo de los días, no al generarlas.
 
 ## Por qué funcionan las flashcards
 
@@ -15,7 +15,7 @@ Dos ideas están detrás de este método y las dos tienen respaldo en la investi
 
 **Recuperación activa.** Según el manual de Anki, intentar recordar la respuesta antes de mirarla funciona mejor que leer o escuchar de forma pasiva, y los fallos te enseñan qué material necesitas repasar. En un estudio clásico de Karpicke y Roediger (2008), los participantes aprendían traducciones de palabras con una especie de tarjetas informáticas. Los autores concluyeron que seguir recuperando las palabras tras el primer acierto era lo que más ayudaba a retenerlas, mientras que seguir estudiándolas sin ponerse a prueba aportaba poco.
 
-**Repaso espaciado.** Consiste en repetir el contenido repartido en el tiempo, justo cuando estás a punto de olvidarlo, en vez de concentrarlo todo en una tarde. Una revisión de Cepeda y colaboradores (2006), que reunió 839 comparaciones de 317 experimentos, encontró que el intervalo óptimo entre sesiones depende de cuánto tiempo necesitas recordar el contenido: cuanto más lejos esté el examen, más conviene espaciar. Y la revisión de Dunlosky y colaboradores (2013) calificó tanto la práctica de recuperación como el estudio distribuido como técnicas de alta utilidad.
+**Repaso espaciado.** Consiste en repetir el contenido repartido en el tiempo, justo cuando estás a punto de olvidarlo, en vez de concentrarlo todo en una tarde. Una revisión de Cepeda y colaboradores (2006), que reunió 839 comparaciones de 317 experimentos, encontró que el intervalo óptimo entre sesiones depende de cuánto tiempo necesitas recordar el contenido: cuanto más lejos esté [el examen](/estudiantes/preparar-examen-en-7-dias), más conviene espaciar. Y la revisión de Dunlosky y colaboradores (2013) calificó tanto la práctica de recuperación como el estudio distribuido como técnicas de alta utilidad.
 
 ## Qué herramientas puedes usar
 
@@ -33,7 +33,7 @@ Genera tarjetas solo de lo que de verdad tienes que recordar: definiciones, fór
 
 ## Paso 2: pide tarjetas con un formato fijo
 
-Un prompt que funciona bien:
+Un [prompt](/dia-a-dia/como-escribir-buenos-prompts) que funciona bien:
 
 > "Con estos apuntes de [asignatura], crea tarjetas de estudio. Reglas: una sola idea por tarjeta; la pregunta debe poder responderse en una o dos frases; no uses preguntas de sí o no; usa solo la información del texto; si no hay suficiente información para una tarjeta, no la crees. Devuélvelas en una tabla con dos columnas: Pregunta y Respuesta, separadas por un tabulador."
 

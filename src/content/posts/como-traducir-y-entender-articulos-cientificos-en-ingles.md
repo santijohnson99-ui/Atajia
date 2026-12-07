@@ -48,7 +48,7 @@ Para un trabajo de clase, lo normal es llegar a la segunda pasada.
 |---|---|---|
 | Entender un párrafo | DeepL o Google Traductor (texto) | Copia solo un fragmento, de forma que puedas comparar con el original |
 | Traducir un documento entero | Traducción de documentos de DeepL o Google Traductor | DeepL admite Word, PowerPoint y PDF según su ayuda; para Google Traductor, mira en su ayuda qué tipos de documento admite. Los límites de tamaño y de plan cambian |
-| Entender un concepto o una frase difícil | Asistente de IA | Pídele explicación, no una sustitución del texto original |
+| Entender un concepto o una frase difícil | [Asistente de IA](/dia-a-dia/comparar-herramientas-ia-gratuitas) | Pídele explicación, no una sustitución del texto original |
 
 Como orientación: la ayuda de DeepL indica que las traducciones de documentos de la cuenta gratuita no se pueden editar sin un plan de pago, así que a veces te convendrá copiar el texto en vez de subir el archivo. Y la ayuda de Google Traductor remite a otra página sobre documentos y sitios web; su contenido y disponibilidad pueden variar según el dispositivo y la región.
 

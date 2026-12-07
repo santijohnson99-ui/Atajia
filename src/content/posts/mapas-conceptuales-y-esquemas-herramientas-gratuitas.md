@@ -23,7 +23,7 @@ La teoría de los mapas conceptuales la desarrolló Joseph Novak y se divulga de
 
 Un metaanálisis de Nesbit y Adesope publicado en 2006 en la *Review of Educational Research* reunió 55 estudios con 5.818 participantes, desde cuarto curso de primaria hasta la universidad y en materias como ciencias, psicología o enfermería. Concluyó que usar mapas conceptuales se asociaba con mejor retención del conocimiento en varias situaciones, aunque el tamaño del efecto iba de pequeño a grande según cómo se usaran los mapas y con qué se comparaban.
 
-Lo prudente que puedes sacar de ahí es que los mapas conceptuales pueden ayudar a aprender, no que funcionen por arte de magia con cualquier método. El resumen del estudio no detalla las diferencias entre estudiar un mapa ya hecho y construirlo uno mismo, así que no afirmaremos cuál es mejor. Sí es razonable pensar que, si el mapa te obliga a explicar relaciones con tus palabras, estás haciendo un trabajo mental más activo que si solo copias apuntes con otro formato.
+Lo prudente que puedes sacar de ahí es que los mapas conceptuales pueden ayudar a aprender, no que funcionen por arte de magia con cualquier método. El resumen del estudio no detalla las diferencias entre estudiar un mapa ya hecho y construirlo uno mismo, así que no afirmaremos cuál es mejor. Sí es razonable pensar que, si el mapa te obliga a explicar relaciones con tus palabras, estás haciendo un trabajo mental más activo que si solo copias [apuntes](/estudiantes/herramientas-gratuitas-apuntes-clase) con otro formato.
 
 ## Cómo construir un buen mapa conceptual
 

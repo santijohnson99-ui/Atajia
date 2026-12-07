@@ -7,7 +7,7 @@ pubDate: 2026-12-07
 draft: false
 ---
 
-Un autónomo puede reducir esta misma semana el tiempo que dedica a cinco tareas repetitivas (correos frecuentes, presupuestos, redes sociales, resúmenes de reuniones y preguntas de clientes) pidiendo a un asistente de IA que prepare el borrador mientras tú lo revisas y decides. No hace falta instalar nada complicado: basta un chat, buenos prompts y un poco de cuidado con los datos de tus clientes.
+Un autónomo puede reducir esta misma semana el tiempo que dedica a cinco tareas repetitivas (correos frecuentes, presupuestos, redes sociales, resúmenes de reuniones y preguntas de clientes) pidiendo a un asistente de IA que prepare el borrador mientras tú lo revisas y decides. No hace falta instalar nada complicado: basta un chat, [buenos prompts](/dia-a-dia/como-escribir-buenos-prompts) y un poco de cuidado con los datos de tus clientes.
 
 Como autónomo, tu tiempo es tu recurso más caro. Muchas horas se van en tareas pequeñas que se repiten: contestar correos parecidos, redactar presupuestos o publicar en redes. Los ejemplos de este artículo son ilustrativos: adáptalos a tu actividad y comprueba con tu propio trabajo cuánto ahorras.
 
@@ -23,7 +23,7 @@ Sobre la privacidad de la herramienta, consulta sus condiciones. Por ejemplo, la
 
 Casi todos los negocios reciben las mismas preguntas: precios, plazos, cómo se trabaja.
 
-**Cómo hacerlo:** pide a la IA que redacte plantillas de respuesta a tus 5 preguntas más habituales. Guárdalas en tu correo como respuestas rápidas y personaliza solo el saludo y los detalles.
+**Cómo hacerlo:** pide a la IA que redacte [plantillas de respuesta](/negocios/plantillas-correo-clientes-10-casos-reales) a tus 5 preguntas más habituales. Guárdalas en tu correo como respuestas rápidas y personaliza solo el saludo y los detalles.
 
 > **Prompt reutilizable:** "Soy [profesión] y trabajo con [tipo de cliente]. Redacta una respuesta amable y breve a un cliente que pregunta por [tema]. Tono cercano y profesional, máximo 120 palabras. Deja entre corchetes los datos que yo deba completar y no inventes precios ni plazos."
 
@@ -68,7 +68,7 @@ Después elige tres ideas, pide el texto de cada una y reescríbelo con tus pala
 
 Tomar notas mientras hablas con un cliente es incómodo.
 
-**Cómo hacerlo:** con el permiso de las personas implicadas, usa una herramienta de transcripción y pide un resumen con acuerdos y próximos pasos. Informa siempre de que grabas o transcribes, y no subas datos sensibles a servicios que no conozcas. Si solo quieres un resumen, puedes escribir tú tus notas sueltas (sin datos personales) y pedir que las ordene.
+**Cómo hacerlo:** con el permiso de las personas implicadas, usa una [herramienta de transcripción](/negocios/transcribir-reuniones-resumen-acuerdos) y pide un resumen con acuerdos y próximos pasos. Informa siempre de que grabas o transcribes, y no subas datos sensibles a servicios que no conozcas. Si solo quieres un resumen, puedes escribir tú tus notas sueltas (sin datos personales) y pedir que las ordene.
 
 > **Prompt reutilizable:** "Estas son mis notas de una reunión con un cliente. Organízalas en: 1) acuerdos, 2) tareas con responsable y fecha, 3) dudas pendientes, 4) borrador de correo de seguimiento de 100 palabras. No añadas nada que no esté en las notas. Notas: [pega aquí]"
 
@@ -78,7 +78,7 @@ Antes de elegir una herramienta de transcripción, revisa en su documentación o
 
 Las dudas repetidas pueden resolverse con una página de preguntas frecuentes.
 
-**Cómo hacerlo:** reúne las preguntas reales de tus clientes (sin nombres), pide a la IA que las ordene y redacte respuestas claras, y publícalas en tu web o redes. Reducirás los mensajes repetidos.
+**Cómo hacerlo:** reúne las preguntas reales de tus clientes (sin nombres), pide a la IA que las ordene y redacte respuestas claras, y publícalas en [tu web](/negocios/crear-web-sencilla-negocio-sin-programar) o redes. Reducirás los mensajes repetidos.
 
 > **Prompt reutilizable:** "Te paso una lista de preguntas que me hacen mis clientes. Agrúpalas por temas, elimina duplicados y redacta una respuesta de 2-3 frases para cada una usando solo los datos que te doy. Marca con [REVISAR] cualquier respuesta que dependa de información que no te haya dado. Datos de mi negocio: [horarios, plazos, formas de pago]."
 

@@ -89,7 +89,7 @@ Si, además, usaste un asistente para revisar la redacción, indícalo en el tex
 - **Poner en cursiva lo que no toca**, o no ponerlo en lo que sí (título del libro, revista, volumen).
 - **Mayúsculas de título en inglés en todas las palabras.** En APA, el título de libro o artículo va en minúscula salvo la primera palabra y nombres propios.
 - **Mezclar formatos** (APA con otro estilo) por copiar de distintos generadores.
-- **Dejar que la IA genere las referencias sin comprobar** que existen realmente.
+- **Dejar que la IA genere las referencias sin comprobar** [que existen realmente](/estudiantes/como-detectar-cuando-la-ia-se-inventa-una-fuente).
 - **No citar el uso de IA** cuando tu centro lo exige.
 
 ## Preguntas frecuentes

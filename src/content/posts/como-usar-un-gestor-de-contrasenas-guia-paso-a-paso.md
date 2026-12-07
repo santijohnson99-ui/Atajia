@@ -6,7 +6,7 @@ pubDate: 2026-12-07
 draft: false
 ---
 
-Un gestor de contraseñas es una aplicación que guarda tus claves cifradas y las rellena por ti, de modo que solo tienes que recordar una: la contraseña maestra. Para usarlo, eliges uno, creas una contraseña maestra larga y que solo conozcas tú, importas las contraseñas que ya tienes guardadas, sustituyes poco a poco las repetidas o débiles por otras generadas por la herramienta y activas la verificación en dos pasos. Esta guía explica cada paso y las diferencias entre las opciones más conocidas.
+Un gestor de contraseñas es una aplicación que guarda tus claves cifradas y las rellena por ti, de modo que solo tienes que recordar una: la contraseña maestra. Para usarlo, eliges uno, creas una contraseña maestra larga y que solo conozcas tú, importas las contraseñas que ya tienes guardadas, sustituyes poco a poco las repetidas o débiles por otras generadas por la herramienta y activas la [verificación en dos pasos](/negocios/proteger-cuentas-contrasenas-verificacion-dos-pasos). Esta guía explica cada paso y las diferencias entre las opciones más conocidas.
 
 No recomendamos ninguna marca en concreto. Describimos lo que dice la documentación oficial de cada una, consultada en diciembre de 2026. Las funciones y los planes cambian, así que revisa las condiciones actuales antes de decidir.
 

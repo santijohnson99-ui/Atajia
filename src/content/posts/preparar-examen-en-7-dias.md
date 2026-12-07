@@ -49,7 +49,7 @@ Repasa tu registro de errores y las preguntas que más has fallado. No intentes 
 
 ## Cómo usar la IA en cada fase
 
-La IA es útil para tareas de apoyo. Ejemplos de prompts:
+La IA es útil para tareas de apoyo. Ejemplos de [prompts](/dia-a-dia/como-escribir-buenos-prompts):
 
 **Organizar el plan:**
 > "Tengo un examen de [asignatura] dentro de 7 días. Estos son los temas: [lista]. Puedo estudiar 3 horas al día. Prepara un calendario que dé más tiempo a los temas que marco como difíciles: [temas]. Incluye repasos breves de lo estudiado el día anterior y un simulacro el día 6."
@@ -70,7 +70,7 @@ El día 2, tras estudiar el tema 2, cierras los apuntes y escribes cómo se desp
 
 ## Cómo adaptar el plan si tienes menos tiempo o más temario
 
-Si solo te quedan tres o cuatro días, no intentes comprimir los siete: prioriza. Ordena los temas por peso en el examen y por lo flojo que estés, estudia primero los que más puntúan y deja los marginales para un repaso de lectura rápida. Mantén al menos un autoexamen por tema y un repaso espaciado corto (al día siguiente), porque eso es lo que más rinde por minuto invertido.
+Si solo te quedan tres o cuatro días, no intentes comprimir los siete: prioriza. Ordena los temas por peso en el examen y por lo flojo que estés, estudia primero los que más puntúan y deja los marginales para un repaso de lectura rápida. Mantén al menos un autoexamen por tema y un [repaso espaciado](/estudiantes/flashcards-con-ia-y-anki) corto (al día siguiente), porque eso es lo que más rinde por minuto invertido.
 
 Si, por el contrario, tienes un temario muy extenso, divide cada tema en subapartados y trata cada uno como una unidad con su propia ronda de preguntas. Un buen indicador de que avanzas es que cada día necesitas mirar menos tus apuntes para contestar las preguntas de los días anteriores. Si pasa lo contrario, baja el ritmo de temas nuevos y dedica más tiempo a repasar.
 

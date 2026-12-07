@@ -37,11 +37,11 @@ La web oficial presenta OneNote como una aplicación gratuita para todos tus dis
 
 ### Google Keep
 
-Según un artículo del blog oficial de Google, Keep permite grabar notas de voz que se transcriben, extraer el texto de una foto (por ejemplo, de una pizarra), dibujar con una herramienta de lápiz y buscar palabras dentro de notas manuscritas e imágenes. También ofrece etiquetas, colores, recordatorios y una integración con Google Docs, donde puedes arrastrar notas a un documento. Es muy ágil para capturar ideas, pero para apuntes largos y muy estructurados quizá te quedes corto.
+Según un artículo del blog oficial de Google, Keep permite grabar [notas de voz que se transcriben](/negocios/transcribir-reuniones-resumen-acuerdos), extraer el texto de una foto (por ejemplo, de una pizarra), dibujar con una herramienta de lápiz y buscar palabras dentro de notas manuscritas e imágenes. También ofrece etiquetas, colores, recordatorios y una integración con Google Docs, donde puedes arrastrar notas a un documento. Es muy ágil para capturar ideas, pero para apuntes largos y muy estructurados quizá te quedes corto.
 
 ### Notion
 
-El centro de ayuda de Notion organiza su contenido en torno a páginas y bloques, bases de datos, vistas de base de datos y plantillas. En la práctica, es útil si quieres, además de apuntes, una tabla con las fechas de examen, el estado de cada tema y tu calendario de repaso. Los detalles del plan gratuito y de las ventajas para estudiantes no los hemos podido confirmar en su web oficial, así que consúltalos allí.
+El centro de ayuda de Notion organiza su contenido en torno a páginas y bloques, bases de datos, vistas de base de datos y plantillas. En la práctica, es útil si quieres, además de apuntes, una tabla con las [fechas de examen](/estudiantes/preparar-examen-en-7-dias), el estado de cada tema y tu calendario de repaso. Los detalles del plan gratuito y de las ventajas para estudiantes no los hemos podido confirmar en su web oficial, así que consúltalos allí.
 
 ### Obsidian
 

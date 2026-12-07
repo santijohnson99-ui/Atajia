@@ -27,7 +27,7 @@ Hay cuatro caminos realistas. No hay uno mejor en términos absolutos: depende d
 |---|---|---|---|
 | Constructor web todo en uno | Quien quiere publicar rápido y no tocar nada técnico | El alojamiento y las actualizaciones van incluidos | Menos libertad y más dependencia de la plataforma |
 | WordPress alojado (WordPress.com) | Quien quiere un sistema muy extendido con menos mantenimiento | Automattic se ocupa de actualizaciones, seguridad y copias | Menos control sobre el código del que da el modelo autoalojado |
-| WordPress autoalojado (WordPress.org) | Quien busca máxima flexibilidad y acepta responsabilidades técnicas | Control total y gran variedad de temas y plugins | Tú gestionas el hosting, las copias, la seguridad y las actualizaciones |
+| WordPress autoalojado (WordPress.org) | Quien busca máxima flexibilidad y acepta responsabilidades técnicas | Control total y gran variedad de temas y plugins | Tú gestionas el hosting, [las copias](/negocios/copias-de-seguridad-autonomos-guia-sencilla), la seguridad y las actualizaciones |
 | Sitio estático (por ejemplo, GitHub Pages) | Quien se maneja con archivos y repositorios | Es simple y el alojamiento puede ser gratuito | Exige conocimientos técnicos; no es para quien no quiera tocar código |
 
 La diferencia entre las dos versiones de WordPress la explica la propia documentación de WordPress.com: en el servicio alojado la plataforma se encarga de actualizaciones, seguridad y copias, mientras que en la versión autoalojada instalas el software en un hosting que contratas aparte y asumes tú el mantenimiento. Los sitios estáticos (HTML, CSS y JavaScript publicados desde un repositorio, como hace GitHub Pages) son sencillos y baratos de alojar, pero implican trabajar con archivos y código.

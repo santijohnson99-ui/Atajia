@@ -89,7 +89,7 @@ Antes de incluir cualquier fuente en un trabajo, comprueba:
 - **Fiarte de que "tiene pinta de real".** Una cita con DOI, número de volumen y páginas puede ser completamente falsa. La apariencia formal no prueba nada.
 - **Pedirle a la IA que verifique sus propias fuentes.** Preguntar "¿estás seguro de que existe?" suele generar una respuesta igual de segura. Verifica fuera del chat.
 - **Comprobar solo que "algo parecido existe".** Que haya un artículo con un título similar no valida una cita con autores o año distintos.
-- **Copiar la bibliografía entera sin abrir ninguna fuente.** Aunque todas existan, puede que no digan lo que se afirma.
+- **Copiar la [bibliografía](/estudiantes/citar-apa-7-bibliografia) entera sin abrir ninguna fuente.** Aunque todas existan, puede que no digan lo que se afirma.
 - **Dar por buenos los datos sin cita.** Las cifras sueltas ("el 70 % de los estudiantes...") también se inventan. Si no encuentras de dónde salen, no las uses.
 - **Pensar que un modelo con búsqueda web no se equivoca.** Puede enlazar páginas reales y resumirlas mal. Abre siempre el enlace.
 

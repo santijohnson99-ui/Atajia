@@ -35,7 +35,7 @@ La diferencia en el resultado es enorme: la primera petición obliga a la IA a a
 
 ## Ejemplo antes y después en el trabajo
 
-Imagina que necesitas un correo para pedir a un proveedor que adelante una entrega. Este caso es ilustrativo.
+Imagina que necesitas [un correo](/negocios/plantillas-correo-clientes-10-casos-reales) para pedir a un proveedor que adelante una entrega. Este caso es ilustrativo.
 
 **Antes:**
 
@@ -107,7 +107,7 @@ Guarda las que uses a menudo en tus notas y cámbialas según lo que necesites. 
 
 - **Ser demasiado vago.** Cuanto más contexto des, mejor. "Hazlo bien" no es una instrucción.
 - **Pedir muchas cosas a la vez.** Mezclar cinco tareas en un solo mensaje diluye todas. Sepáralas.
-- **Dar por buenos los datos.** La IA puede inventar cifras o fuentes. Verifica lo importante.
+- **Dar por buenos los datos.** La IA puede [inventar cifras o fuentes](/estudiantes/como-detectar-cuando-la-ia-se-inventa-una-fuente). Verifica lo importante.
 - **Compartir datos privados.** No pegues contraseñas, datos bancarios ni información confidencial de otras personas. La Agencia Española de Protección de Datos aconseja describir un caso ficticio en lugar de uno real cuando necesites ayuda.
 - **Alargar el prompt sin criterio.** Más texto no siempre es mejor: añade lo que cambia la respuesta y quita lo que sobra.
 - **Abandonar tras el primer intento.** Con un par de ajustes suele salir lo que buscabas.
