@@ -9,16 +9,16 @@ draft: false
 
 Si alguien ha sacado dinero de tu cuenta o ha usado tu tarjeta sin tu permiso, la ley obliga al banco a devolverte el importe de inmediato, como tarde al final del día hábil siguiente a que se lo comuniques. La única excepción es que tenga motivos razonables para sospechar que el fraude lo has cometido tú y lo comunique por escrito al Banco de España. Avisa sin demora y, como máximo, en los 13 meses siguientes al cargo. Si el banco no te lo devuelve, reclama por escrito a su servicio de atención al cliente y, si no responde en 15 días hábiles o la respuesta no te convence, acude al Banco de España.
 
-Esta guía explica qué dice la normativa española (el Real Decreto-ley 19/2018 de servicios de pago), qué aclaró el Tribunal de Justicia de la UE en octubre de 2026 y cómo reclamar, con un modelo de escrito. Es información general, no asesoramiento jurídico. Si acabas de pulsar un enlace fraudulento, empieza por nuestra guía para [detectar un phishing y qué hacer en los primeros minutos](/dia-a-dia/como-detectar-correo-sms-fraudulento-phishing).
+Aquí verás qué dice la ley (el Real Decreto-ley 19/2018 de servicios de pago), qué aclaró el Tribunal de Justicia de la UE en octubre de 2026 y cómo reclamar, con un modelo de escrito. Es información general, no asesoramiento jurídico. Si acabas de pulsar un enlace fraudulento, empieza por nuestra guía para [detectar un phishing y qué hacer en los primeros minutos](/dia-a-dia/como-detectar-correo-sms-fraudulento-phishing).
 
 ## Lo primero: ¿autorizaste tú la operación?
 
 Todo depende de esta pregunta, porque la ley protege mucho más las operaciones **no autorizadas**:
 
-- **No autorizada:** la orden de pago no la diste tú. Por ejemplo, alguien usa los datos de tu tarjeta para comprar por internet, o entra en tu banca online con tus claves y hace una transferencia. En el caso que resolvió el Tribunal de Justicia de la UE en 2026, la clienta había escrito sus claves en una web falsa que imitaba a su banco, y el estafador las usó para transferirse unos 700 euros. Se trató como una operación no autorizada.
+- **No autorizada:** la orden de pago no la diste tú. Por ejemplo, alguien usa los datos de tu tarjeta para comprar por internet, o entra en tu banca online con tus claves y hace una transferencia. Más abajo verás un caso de claves escritas en una web falsa.
 - **Autorizada, aunque fuera con engaño:** fuiste tú quien dio la orden. Por ejemplo, enviaste un Bizum o una transferencia a alguien que se hacía pasar por comprador, por un familiar o por tu banco. Aquí no se aplica el mismo derecho a la devolución inmediata.
 
-Hay casos dudosos y el banco puede discrepar. Cuenta los hechos tal como ocurrieron: la ley pone en el banco la carga de la prueba.
+En casos dudosos, cuenta los hechos tal como ocurrieron: la carga de la prueba es del banco.
 
 ## Qué dice la ley sobre las operaciones no autorizadas
 
@@ -29,11 +29,11 @@ El Real Decreto-ley 19/2018, que adapta a España la directiva europea de servic
 - **Devolución inmediata (artículo 45).** Como tarde, al final del día hábil siguiente a que lo detecte o se lo comuniques, dejando tu cuenta como estaba antes del cargo.
 - **Hasta 50 euros a tu cargo (artículo 46).** Si se usó una tarjeta o un medio de pago perdido, robado o sustraído, puedes asumir hasta 50 euros de las operaciones anteriores a tu aviso. No pagas nada si no pudiste darte cuenta de la pérdida antes del pago o si la culpa fue del banco o de su personal. Lo que ocurra después de tu aviso corre a cargo del banco, salvo fraude por tu parte.
 - **Sin autenticación reforzada, no respondes (artículo 46).** Si el banco no exigió autenticación reforzada (como un segundo factor de confirmación), no asumes pérdidas salvo que hayas actuado de forma fraudulenta.
-- **Cuándo puedes pagarlo todo.** Si actuaste con fraude o incumpliste deliberadamente o por negligencia grave tu obligación de [proteger la tarjeta y tus claves](/negocios/proteger-cuentas-contrasenas-verificacion-dos-pasos) (artículo 41). Pero eso no permite al banco negarse a devolverte el dinero de entrada.
+- **Cuándo puedes pagarlo todo.** Si actuaste con fraude o incumpliste deliberadamente o por negligencia grave tu obligación de [proteger la tarjeta y tus claves](/negocios/proteger-cuentas-contrasenas-verificacion-dos-pasos) (artículo 41). Aun así, el banco no puede negarse a devolverlo de entrada.
 
 ## Qué aclaró el Tribunal de Justicia de la UE en octubre de 2026
 
-El 15 de octubre de 2026, en el asunto C-70/25, el tribunal analizó el caso de un banco que se negaba a devolver una operación no autorizada porque consideraba que su clienta había sido muy descuidada al escribir sus claves en una web falsa.
+El 15 de octubre de 2026, en el asunto C-70/25, el tribunal analizó el caso de una clienta que escribió sus claves en una web falsa que imitaba a su banco. El estafador se transfirió unos 700 euros y el banco se negó a devolverlos porque la consideraba muy descuidada. Se trató como una operación no autorizada.
 
 Su respuesta: **la negligencia grave del cliente no permite al banco negarse a la devolución inmediata**. Primero tiene que devolver el dinero. Después puede reclamar al cliente las pérdidas, pero solo si demuestra que incumplió sus obligaciones deliberadamente o por negligencia grave, y la prueba le corresponde al banco. La sentencia interpreta la directiva en la que se basa la ley española, así que puedes citarla en tu reclamación.
 
@@ -45,7 +45,7 @@ Bloquea la tarjeta o el acceso desde la app o la web, o llama al teléfono ofici
 
 ### 2. Denuncia ante la Policía o la Guardia Civil
 
-El Banco de España recomienda presentar denuncia ante la Policía, la Guardia Civil o el juzgado en caso de uso fraudulento de una tarjeta. Lleva capturas, extractos y los mensajes del estafador.
+El Banco de España recomienda presentar denuncia ante la Policía, la Guardia Civil o el juzgado en caso de uso fraudulento de una tarjeta. Lleva capturas, extractos y mensajes.
 
 ### 3. Reclama por escrito al servicio de atención al cliente del banco
 
@@ -61,13 +61,13 @@ Un modelo que puedes adaptar:
 
 ### 4. Espera la respuesta (15 días hábiles)
 
-Según el Banco de España, si la reclamación tiene que ver con un servicio de pago (tarjetas, transferencias, Bizum, cargos en cuenta), puedes acudir a él si el banco no contesta en 15 días hábiles o si no estás de acuerdo con su respuesta.
+En los servicios de pago (tarjetas, transferencias, Bizum, cargos en cuenta), el Banco de España indica que puedes acudir a él si el banco no contesta en 15 días hábiles o si su respuesta no te convence.
 
 ### 5. Reclama ante el Banco de España
 
 Tienes tres vías:
 
-- **Por internet**, en la sede electrónica del Banco de España, con certificado digital o Cl@ve. Si no tienes ninguno, te lo explicamos en la guía sobre [firma electrónica](/negocios/firma-electronica-que-es-como-usarla).
+- **Por internet**, en la sede electrónica del Banco de España, con certificado digital o Cl@ve. Si no tienes ninguno, mira nuestra guía de [firma electrónica](/negocios/firma-electronica-que-es-como-usarla).
 - **En papel**, en el Registro General del Banco de España o en cualquiera de sus sucursales.
 - **Por correo postal** a: Banco de España, Departamento de Conducta de Entidades, C/ Alcalá 48, 28014 Madrid.
 
@@ -75,23 +75,23 @@ El correo electrónico no sirve. Tendrás que identificarte, indicar la entidad,
 
 ### 6. Qué esperar del informe
 
-El Banco de España emite un informe motivado sobre si el banco actuó conforme a la normativa y a las buenas prácticas. **No es vinculante**: el banco puede aceptarlo y rectificar, llegar a un acuerdo contigo o rechazarlo. Aun así, según el propio Banco de España, más de la mitad de los expedientes admitidos acabaron a favor del cliente, y un informe favorable suele ser un apoyo relevante si después vas a los tribunales.
+El Banco de España emite un informe motivado sobre si el banco actuó conforme a la normativa y a las buenas prácticas. **No es vinculante**: el banco puede rectificar, llegar a un acuerdo contigo o rechazarlo. Aun así, según el propio Banco de España, más de la mitad de los expedientes admitidos acabaron a favor del cliente, y un informe favorable ayuda si después vas a los tribunales.
 
 ## Si fuiste tú quien hizo el pago engañado
 
-Si enviaste tú un Bizum o una transferencia creyendo que hablabas con tu banco, un comprador o un familiar, la operación se considera autorizada y no se aplica la devolución inmediata de los artículos 45 y 46. Aun así, avisa al banco de inmediato (cuanto antes lo sepa, antes puede intentar actuar, aunque no hay garantía), denuncia con todas las pruebas y reclama por escrito explicando con detalle cómo fue el engaño.
+Si enviaste tú el Bizum o la transferencia, la operación se considera autorizada y no se aplica la devolución inmediata de los artículos 45 y 46. Aun así, avisa al banco de inmediato (cuanto antes lo sepa, antes puede intentar actuar, aunque no hay garantía), denuncia con todas las pruebas y reclama por escrito explicando con detalle cómo fue el engaño.
 
 En noviembre de 2025, el Parlamento Europeo y el Consejo alcanzaron un acuerdo sobre un nuevo reglamento de servicios de pago que obligará a los bancos a devolver el dinero en algunos casos en los que el estafador se hizo pasar por empleado del banco, si la víctima lo denuncia a la policía y avisa a su banco. A diciembre de 2026, esas reglas todavía no se aplican.
 
 ## Un ejemplo práctico
 
-Este caso es ilustrativo. Un martes por la noche, Andrés ve en la app tres compras por internet de 89, 145 y 210 euros que no ha hecho. Bloquea la tarjeta y llama al teléfono oficial del banco a las 22:40. El miércoles denuncia en comisaría y envía la reclamación por el formulario de la web, con el modelo de arriba y la copia de la denuncia.
+Un caso ilustrativo: un martes por la noche, Andrés ve en la app tres compras por internet de 89, 145 y 210 euros que no ha hecho. Bloquea la tarjeta y llama al teléfono oficial del banco a las 22:40. El miércoles denuncia en comisaría y reclama por el formulario de la web con el modelo de arriba y la denuncia adjunta.
 
 El banco contesta que las compras se hicieron con los datos correctos de la tarjeta. Andrés responde que eso no basta para probar que las autorizó (artículo 44) y que debían devolverle el importe al día hábil siguiente (artículo 45). Pasados 15 días hábiles sin solución, reclama en la sede electrónica del Banco de España con Cl@ve, adjuntando todo.
 
 ## Errores comunes
 
-- **Esperar a ver si el banco se da cuenta solo.** La ley te pide avisar sin demora desde que te enteras.
+- **Esperar a ver si el banco se da cuenta solo.** Debes avisar sin demora.
 - **Reclamar solo por teléfono.** Necesitas una reclamación por escrito con justificante para ir al Banco de España.
 - **Aceptar el primer "no" porque te dicen que fuiste negligente.** Si la operación no fue autorizada, primero deben devolverte el dinero, y la negligencia grave la tienen que probar ellos.
 - **Ir al Banco de España sin reclamar antes al banco.** No lo admitirán.
@@ -101,19 +101,19 @@ El banco contesta que las compras se hicieron con los datos correctos de la tarj
 
 ### ¿Cuánto tiempo tengo para reclamar un cargo que no reconozco?
 
-La ley pide avisar sin demora injustificada desde que te enteras y, como máximo, en 13 meses desde el cargo. No apures el plazo.
+Sin demora desde que te enteras y, como máximo, 13 meses desde el cargo. No apures el plazo.
 
 ### ¿El banco puede quedarse con 50 euros?
 
-Solo si se usó una tarjeta o un medio de pago perdido, robado o sustraído, y solo por las operaciones anteriores a tu aviso. No se aplica si no pudiste detectar la pérdida, si la culpa fue del banco o si no se exigió autenticación reforzada.
+Solo por las operaciones anteriores a tu aviso hechas con una tarjeta o medio de pago perdido o robado. Nunca si no pudiste detectar la pérdida, si la culpa fue del banco o si no exigió autenticación reforzada.
 
 ### ¿Y si el banco me devuelve el dinero y luego me lo reclama?
 
-Puede hacerlo si demuestra que actuaste con fraude o negligencia grave. La prueba le corresponde a él, según la ley española y la sentencia del Tribunal de Justicia de la UE de octubre de 2026.
+Puede, pero solo si demuestra que actuaste con fraude o negligencia grave: la prueba le corresponde a él.
 
 ### ¿Necesito abogado para reclamar al Banco de España?
 
-No. Puedes presentar tú la reclamación, por internet, en papel o por correo. Si después quieres ir a los tribunales, consulta con una asociación de consumidores o un abogado.
+No. Puedes presentarla tú. Si después quieres ir a los tribunales, consulta con una asociación de consumidores o un abogado.
 
 ## Fuentes
 

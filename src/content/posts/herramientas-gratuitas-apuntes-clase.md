@@ -4,6 +4,7 @@ seoTitle: "Las mejores herramientas gratis para tomar apuntes"
 description: "Comparamos OneNote, Google Keep, Notion, Obsidian, Joplin y Apple Notas según su documentación oficial para que elijas la que encaja con cómo estudias."
 section: estudiantes
 pubDate: 2026-12-07
+updatedDate: 2026-12-07
 draft: false
 ---
 
@@ -74,6 +75,7 @@ Supón que cursas cuatro asignaturas y usas portátil y móvil.
 - **Haz copias de seguridad.** Exporta de vez en cuando tus notas, sobre todo si dependes de una cuenta.
 - **Escribe con tus palabras**, en vez de copiar literalmente lo que dice el profesor.
 - **Usa títulos y etiquetas coherentes** para poder buscar después.
+- **Ten un único sitio para las dudas.** Apunta en una nota aparte lo que no entiendas y llévala a la siguiente clase o a tutorías.
 - **Respeta las normas de grabación:** pide permiso antes de grabar audio o hacer fotos en clase.
 
 ## Errores comunes
@@ -89,6 +91,10 @@ Supón que cursas cuatro asignaturas y usas portátil y móvil.
 ### ¿Es mejor escribir a mano o a teclado?
 
 Depende de la materia y de tus hábitos. A mano suele resultar más cómodo para fórmulas y esquemas; a teclado, para ir rápido. Si usas tableta, comprueba qué apps admiten escritura a mano.
+
+### ¿Y si prefiero tomar apuntes en papel?
+
+Es igual de válido. Estas herramientas te ayudan a no perderlos: según su documentación, OneNote captura fotos de documentos y pizarras, Google Keep extrae el texto de una foto y Apple Notas escanea documentos. Al final del día, fotografía o escanea tus hojas, guárdalas en la carpeta de la asignatura y ponles un título con fecha y tema para encontrarlas al repasar.
 
 ### ¿Qué app elijo si quiero poder cambiar de herramienta en el futuro?
 
