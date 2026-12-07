@@ -4,7 +4,7 @@ Blog en español (España) monetizado con Google AdSense. Lo opera Claude con re
 
 ## Estado actual (7 dic 2026)
 - Web EN PRODUCCIÓN: https://atajia.es (www redirige a atajia.es con regla 301 de Cloudflare).
-- Hosting: Cloudflare Pages (proyecto `atajia`), despliegue automático al hacer push a `main`. Build `npm run build`, salida `dist`, directorio raíz vacío (la raíz del repo), NODE_VERSION=22.
+- Hosting: Cloudflare Pages (proyecto `atajia-web`, https://atajia-web.pages.dev, con los dominios atajia.es y www.atajia.es), despliegue automático al hacer push a `main`. El 7 dic 2026 sustituyó al proyecto `atajia`, que se quedó enlazado al repo borrado y se eliminó. Build `npm run build`, salida `dist`, directorio raíz vacío (la raíz del repo), NODE_VERSION=22.
 - Repo: github.com/santijohnson99-ui/Atajia (privado). El código está en la RAÍZ del repo. El 7 dic 2026 el dueño borró y volvió a crear el repo con este nombre para quitar la antigua subcarpeta `atajia/`; la app de GitHub "Cloudflare Workers and Pages" se reinstaló con acceso solo a este repo.
 - Copia local: `C:\Users\Santi\Proyectos\Atajia`. Git usa la cuenta `santijohnson99-ui` para este repo (en el ordenador hay otra cuenta, `hispaorg`, para otros proyectos).
 - DNS en Cloudflare (plan Free). Dominio comprado en OVH, nameservers apuntados a Cloudflare.
