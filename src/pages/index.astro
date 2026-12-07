@@ -1,39 +1,122 @@
 ---
 import Base from '../layouts/Base.astro';
-import PostCard from '../components/PostCard.astro';
-import { SITE, SECTIONS } from '../consts';
+import GuideCard from '../components/GuideCard.astro';
+import Icon from '../components/Icon.astro';
+import { SITE, SECTIONS, FEATURED, QUICK, type SectionKey } from '../consts';
 import { getPublished } from '../lib/posts';
+
 const all = await getPublished();
-const posts = all.slice(0, 12);
-const count = (key: string) => all.filter((p) => p.data.section === key).length;
+const bySection = (key: string) => all.filter((p) => p.data.section === key);
+const featured = FEATURED.map((id) => all.find((p) => p.id === id)).filter((p) => !!p);
+const quick = QUICK.filter((q) => all.some((p) => p.id === q.slug));
+const hrefOf = (slug: string) => {
+  const p = all.find((x) => x.id === slug)!;
+  return `/${p.data.section}/${p.id}`;
+};
+const sections = Object.entries(SECTIONS) as [SectionKey, (typeof SECTIONS)[SectionKey]][];
 ---
 <Base>
-  <div class="wrap">
-    <section class="hero">
-      <h1>Haz más en menos tiempo con la tecnología y la IA.</h1>
-      <p>{SITE.description}</p>
-    </section>
-    <h2 class="sr-only">Secciones</h2>
-    <div class="sections">
-      {Object.entries(SECTIONS).map(([key, s]) => (
-        <a class="sec-card" href={`/${key}`}>
-          <h3>{s.name}</h3>
-          <p>{s.desc}</p>
-          <span class="count">{count(key)} {count(key) === 1 ? 'guía' : 'guías'}</span>
-        </a>
-      ))}
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Guías prácticas, gratis y en español</p>
+        <h1 id="hero-title">La tecnología y la IA, <span class="hl">explicadas paso a paso.</span></h1>
+        <p class="lead">{SITE.description}</p>
+        <button type="button" class="hero-search" data-search-open hidden>
+          <Icon name="search" size={22} />
+          <span>¿Qué quieres hacer?<span class="hide-s"> Prueba «resumir un PDF»</span></span>
+          <kbd aria-hidden="true">/</kbd>
+        </button>
+        {quick.length > 0 && (
+          <div class="quick">
+            <span class="quick-label">Atajos:</span>
+            {quick.map((q) => <a href={hrefOf(q.slug)}>{q.label}</a>)}
+          </div>
+        )}
+      </div>
+
+      <nav class="paths" aria-labelledby="paths-title">
+        <h2 class="paths-title" id="paths-title">¿Por dónde empiezo?</h2>
+        <ul>
+          {sections.map(([key, s]) => {
+            const n = bySection(key).length;
+            return (
+              <li>
+                <a class="path" href={`/${key}`} style={`--sec:${s.color};--tint:${s.tint}`}>
+                  <span class="sec-icon"><Icon name={key} size={22} /></span>
+                  <span class="path-text"><strong>{s.who}</strong><span>{s.summary}</span></span>
+                  <span class="path-count">{n} {n === 1 ? 'guía' : 'guías'}</span>
+                  <Icon name="arrow" size={20} class="path-go" />
+                </a>
+              </li>
+            );
+          })}
+        </ul>
+      </nav>
     </div>
-    <h2 class="block">Lo último</h2>
-    {posts.length ? (
-      <>
-        <div class="posts">{posts.map((p) => <PostCard post={p} />)}</div>
-        <p class="more">
-          Ver todas las guías:
-          {Object.entries(SECTIONS).map(([key, s]) => <a href={`/${key}`}>{s.name} ({count(key)})</a>)}
-        </p>
-      </>
-    ) : (
-      <div class="empty">Estamos preparando las primeras guías. Vuelve pronto.</div>
-    )}
-  </div>
+  </section>
+
+  <section class="trust" aria-label="Cómo son nuestras guías">
+    <ul class="wrap">
+      <li><Icon name="shield" /><div><strong>Revisadas a mano</strong><p>Cada guía se contrasta con fuentes oficiales antes de publicarse.</p></div></li>
+      <li><Icon name="list" /><div><strong>Al grano</strong><p>Pasos concretos, errores comunes y preguntas frecuentes en cada guía.</p></div></li>
+      <li><Icon name="refresh" /><div><strong>Al día</strong><p>Cuando una herramienta cambia, actualizamos la guía y lo indicamos.</p></div></li>
+    </ul>
+  </section>
+
+  {all.length === 0 && (
+    <div class="wrap"><div class="empty">Estamos preparando las primeras guías. Vuelve pronto.</div></div>
+  )}
+
+  {featured.length > 0 && (
+    <section class="block" aria-labelledby="featured-title">
+      <div class="wrap">
+        <div class="block-head">
+          <div>
+            <h2 id="featured-title">Empieza por aquí</h2>
+            <p>Una selección de guías para dar los primeros pasos, sea cual sea tu punto de partida.</p>
+          </div>
+        </div>
+        <div class="featured">
+          {featured.map((p, i) => <GuideCard post={p} big={i === 0} />)}
+        </div>
+      </div>
+    </section>
+  )}
+
+  {sections.map(([key, s]) => {
+    const posts = bySection(key);
+    if (!posts.length) return null;
+    return (
+      <section class="block" aria-labelledby={`sec-${key}`} style={`--sec:${s.color};--tint:${s.tint}`}>
+        <div class="wrap">
+          <div class="block-head">
+            <div class="block-title">
+              <span class="sec-icon"><Icon name={key} size={22} /></span>
+              <div>
+                <h2 id={`sec-${key}`}>{s.name}</h2>
+                <p>{s.desc}</p>
+              </div>
+            </div>
+            <a class="link-arrow" href={`/${key}`}>Ver las {posts.length} guías<span class="sr-only"> de {s.name}</span><Icon name="arrow" size={18} /></a>
+          </div>
+          <div class="grid">
+            {posts.slice(0, 6).map((p) => <GuideCard post={p} tag={false} />)}
+          </div>
+        </div>
+      </section>
+    );
+  })}
+
+  <section class="cta" aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta-box">
+        <div>
+          <h2 id="cta-title">¿Echas en falta una guía o has visto un error?</h2>
+          <p>Escríbenos y lo revisamos. También nos sirven tus ideas para nuevas guías.</p>
+        </div>
+        <a class="btn" href={`mailto:${SITE.email}`}><Icon name="mail" size={20} />{SITE.email}</a>
+      </div>
+    </div>
+  </section>
 </Base>

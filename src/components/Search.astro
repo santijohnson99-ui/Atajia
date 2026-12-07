@@ -1,0 +1,110 @@
+---
+// Buscador en ventana (<dialog> nativo: atrapa el foco y se cierra con Esc).
+// Lo abren los botones con [data-search-open], la tecla "/" y Ctrl/Cmd+K.
+// Sin JavaScript los botones siguen ocultos y la web se navega por secciones.
+import { SECTIONS } from '../consts';
+import Icon from './Icon.astro';
+---
+<dialog id="search" class="search" aria-labelledby="search-title">
+  <form class="search-bar" role="search" id="search-form">
+    <h2 id="search-title" class="sr-only">Buscar guías</h2>
+    <Icon name="search" size={22} />
+    <label for="search-input" class="sr-only">Escribe lo que quieres hacer</label>
+    <input id="search-input" type="search" autocomplete="off" spellcheck="false"
+      placeholder="¿Qué quieres hacer? Ej.: resumir un PDF" aria-describedby="search-status" />
+    <button type="button" class="search-close" id="search-close" aria-label="Cerrar buscador"><Icon name="close" size={20} /></button>
+  </form>
+  <p id="search-status" class="search-status" role="status" aria-live="polite"></p>
+  <ul id="search-results" class="search-results"></ul>
+  <div id="search-start" class="search-start">
+    <p class="search-hint">O entra por sección:</p>
+    <ul>
+      {Object.entries(SECTIONS).map(([key, s]) => (
+        <li><a href={`/${key}`} style={`--sec:${s.color};--tint:${s.tint}`}><span class="sec-icon"><Icon name={key} size={18} /></span>{s.name}</a></li>
+      ))}
+    </ul>
+  </div>
+</dialog>
+
+<script>
+  type Item = { t: string; d: string; s: string; c: string; u: string };
+  const dlg = document.getElementById('search') as HTMLDialogElement;
+  const input = document.getElementById('search-input') as HTMLInputElement;
+  const list = document.getElementById('search-results') as HTMLUListElement;
+  const status = document.getElementById('search-status') as HTMLParagraphElement;
+  const start = document.getElementById('search-start') as HTMLDivElement;
+  let data: Item[] | null = null;
+  let opener: HTMLElement | null = null;
+
+  const norm = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+  const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+
+  async function load() {
+    if (data) return;
+    try { data = await (await fetch('/buscar.json')).json(); } catch { data = []; }
+  }
+
+  function run() {
+    const q = norm(input.value.trim());
+    if (!q) { list.innerHTML = ''; status.textContent = ''; start.hidden = false; return; }
+    start.hidden = true;
+    const words = q.split(/\s+/).filter((w) => w.length > 1 || q.length === 1);
+    const hits = (data ?? [])
+      .map((it) => {
+        const t = norm(it.t), all = t + ' ' + norm(it.d) + ' ' + norm(it.s);
+        if (!words.every((w) => all.includes(w))) return null;
+        return { it, score: words.filter((w) => t.includes(w)).length };
+      })
+      .filter((x): x is { it: Item; score: number } => !!x)
+      .sort((a, b) => b.score - a.score)
+      .slice(0, 8);
+    list.innerHTML = hits.map(({ it }) =>
+      `<li><a href="${it.u}" class="sec-${it.c}"><span class="sr-title">${esc(it.t)}</span><span class="sr-desc">${esc(it.d)}</span><span class="sr-sec">${esc(it.s)}</span></a></li>`).join('');
+    status.textContent = hits.length
+      ? `${hits.length} ${hits.length === 1 ? 'guía encontrada' : 'guías encontradas'}`
+      : 'No hay guías con esas palabras. Prueba con otra, por ejemplo «móvil» o «correo».';
+  }
+
+  async function open(from?: HTMLElement | null) {
+    opener = from ?? (document.activeElement as HTMLElement);
+    dlg.showModal();
+    input.focus();
+    input.select();
+    await load();
+    run();
+  }
+
+  document.querySelectorAll<HTMLElement>('[data-search-open]').forEach((b) => {
+    b.hidden = false;
+    b.addEventListener('click', () => open(b));
+  });
+  document.getElementById('search-close')!.addEventListener('click', () => dlg.close());
+  dlg.addEventListener('close', () => opener?.focus());
+  dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+  input.addEventListener('input', run);
+  document.getElementById('search-form')!.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const first = list.querySelector('a');
+    if (first) location.href = first.getAttribute('href')!;
+  });
+  // Flechas para moverse entre resultados.
+  dlg.addEventListener('keydown', (e) => {
+    if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
+    const links = [...list.querySelectorAll('a')];
+    if (!links.length) return;
+    const i = links.indexOf(document.activeElement as HTMLAnchorElement);
+    e.preventDefault();
+    if (e.key === 'ArrowDown') (links[i + 1] ?? links[0]).focus();
+    else if (i <= 0) input.focus();
+    else links[i - 1].focus();
+  });
+  document.addEventListener('keydown', (e) => {
+    const t = e.target as HTMLElement;
+    const typing = t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName);
+    if (dlg.open) return;
+    if ((e.key === '/' && !typing) || (e.key.toLowerCase() === 'k' && (e.ctrlKey || e.metaKey))) {
+      e.preventDefault();
+      open();
+    }
+  });
+</script>

@@ -1,24 +1,25 @@
 ---
 import Base from '../../layouts/Base.astro';
-import PostCard from '../../components/PostCard.astro';
+import GuideCard from '../../components/GuideCard.astro';
+import Icon from '../../components/Icon.astro';
 import { render } from 'astro:content';
 import { SITE, SECTIONS } from '../../consts';
-import { getPublished, fmtDate } from '../../lib/posts';
+import { getPublished, fmtDate, readingTime, related } from '../../lib/posts';
 
 export async function getStaticPaths() {
   const posts = await getPublished();
   return posts.map((post) => ({
     params: { section: post.data.section, slug: post.id },
-    props: { post },
+    props: { post, posts },
   }));
 }
-const { post } = Astro.props;
+const { post, posts } = Astro.props;
 const { title, description, section, pubDate, updatedDate } = post.data;
+const info = SECTIONS[section];
 const { Content, headings } = await render(post);
 const toc = headings.filter((h) => h.depth === 2);
-const related = (await getPublished())
-  .filter((p) => p.id !== post.id && p.data.section === section)
-  .slice(0, 3);
+const more = related(posts, post, 3);
+const minutes = readingTime(post);
 const url = `${SITE.url}/${section}/${post.id}`;
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -34,33 +35,105 @@ const jsonLd = {
 ---
 <Base title={title} description={description} type="article" pubDate={pubDate} updatedDate={updatedDate}>
   <script type="application/ld+json" slot="head" set:html={JSON.stringify(jsonLd)} />
-  <div class="read">
-    <article class="post">
-      <nav class="crumbs" aria-label="Miga de pan">
-        <ol>
-          <li><a href="/">Inicio</a></li>
-          <li><a href={`/${section}`}>{SECTIONS[section].name}</a></li>
-        </ol>
-      </nav>
-      <h1>{title}</h1>
-      <div class="meta">
-        Por {SITE.author} · <time datetime={pubDate.toISOString()}>{fmtDate(pubDate)}</time>
-        {updatedDate && <> · Actualizado el {fmtDate(updatedDate)}</>}
+  <div style={`--sec:${info.color};--tint:${info.tint}`}>
+    <div class="progress" aria-hidden="true"><span id="progreso"></span></div>
+
+    <header class="art-head">
+      <div class="wrap">
+        <div class="art-head-in">
+          <nav class="crumbs" aria-label="Miga de pan">
+            <ol>
+              <li><a href="/">Inicio</a></li>
+              <li><a href={`/${section}`}>{info.name}</a></li>
+            </ol>
+          </nav>
+          <span class="pill"><Icon name={section} size={15} />{info.short}</span>
+          <h1>{title}</h1>
+          <p class="dek">{description}</p>
+          <div class="byline">
+            <span>
+              <span class="avatar" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M10 6h8v8" /></svg>
+              </span>
+              Por <strong>{SITE.author}</strong>
+            </span>
+            {updatedDate
+              ? <span>Actualizada el <time datetime={updatedDate.toISOString()}>{fmtDate(updatedDate)}</time></span>
+              : <span>Publicada el <time datetime={pubDate.toISOString()}>{fmtDate(pubDate)}</time></span>}
+            <span><Icon name="clock" size={17} />{minutes} min de lectura</span>
+          </div>
+        </div>
       </div>
-      {toc.length >= 4 && (
+    </header>
+
+    <div class:list={['wrap', 'art-layout', { 'no-toc': toc.length < 3 }]}>
+      {toc.length >= 3 && (
         <nav class="toc" aria-labelledby="toc-title">
-          <h2 id="toc-title">En esta guía</h2>
-          <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+          <details open id="toc-details">
+            <summary id="toc-title">En esta guía</summary>
+            <ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol>
+          </details>
         </nav>
       )}
-      <Content />
-    </article>
-    {related.length > 0 && (
-      <aside class="related" aria-labelledby="related-title">
-        <h2 id="related-title">Sigue leyendo en {SECTIONS[section].name}</h2>
-        <div class="posts">{related.map((p) => <PostCard post={p} />)}</div>
-        <p class="more end"><a href={`/${section}`}>Ver todas las guías de {SECTIONS[section].name}</a></p>
-      </aside>
+      <article class="prose" id="articulo">
+        <Content />
+        <aside class="note" aria-label="Cómo hacemos esta guía">
+          <Icon name="shield" />
+          <div>
+            <strong>Cómo hacemos esta guía</strong>
+            <p>
+              La redactamos con ayuda de IA, la contrastamos con las fuentes oficiales que citamos y la revisamos a mano antes de publicarla.
+              ¿Ves algo desfasado o incorrecto? Escríbenos a <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.
+            </p>
+          </div>
+        </aside>
+      </article>
+    </div>
+
+    {more.length > 0 && (
+      <section class="more-guides" aria-labelledby="more-title">
+        <div class="wrap">
+          <div class="block-head">
+            <h2 id="more-title">Sigue con {info.name}</h2>
+            <a class="link-arrow" href={`/${section}`}>Ver todas<span class="sr-only"> las guías de {info.name}</span><Icon name="arrow" size={18} /></a>
+          </div>
+          <div class="grid">{more.map((p) => <GuideCard post={p} tag={false} />)}</div>
+        </div>
+      </section>
     )}
   </div>
 </Base>
+
+<script>
+  // Barra de progreso de lectura.
+  const bar = document.getElementById('progreso');
+  const art = document.getElementById('articulo');
+  if (bar && art) {
+    let ticking = false;
+    const update = () => {
+      const r = art.getBoundingClientRect();
+      const total = r.height - window.innerHeight;
+      const p = total > 0 ? Math.min(1, Math.max(0, -r.top / total)) : 1;
+      bar.style.transform = `scaleX(${p})`;
+      ticking = false;
+    };
+    addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+    addEventListener('resize', update);
+    update();
+  }
+
+  // Índice: plegado en móvil y apartado activo resaltado.
+  const details = document.getElementById('toc-details') as HTMLDetailsElement | null;
+  if (details) {
+    if (matchMedia('(max-width: 1080px)').matches) details.open = false;
+    const links = [...details.querySelectorAll<HTMLAnchorElement>('a')];
+    const targets = links.map((a) => document.getElementById(decodeURIComponent(a.hash.slice(1)))).filter((el): el is HTMLElement => !!el);
+    const mark = () => {
+      let current = -1;
+      targets.forEach((t, i) => { if (t.getBoundingClientRect().top < 140) current = i; });
+      links.forEach((a, i) => (i === current ? a.setAttribute('aria-current', 'location') : a.removeAttribute('aria-current')));
+    };
+    addEventListener('scroll', () => requestAnimationFrame(mark), { passive: true });
+    mark();
+  }
+</script>

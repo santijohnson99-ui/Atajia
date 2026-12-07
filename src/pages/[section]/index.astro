@@ -1,29 +1,113 @@
 ---
 import Base from '../../layouts/Base.astro';
-import PostCard from '../../components/PostCard.astro';
-import { SECTIONS } from '../../consts';
-import { getPublished } from '../../lib/posts';
+import GuideCard from '../../components/GuideCard.astro';
+import Icon from '../../components/Icon.astro';
+import { SECTIONS, type SectionKey } from '../../consts';
+import { getPublished, readingTime } from '../../lib/posts';
 
 export function getStaticPaths() {
   return Object.keys(SECTIONS).map((section) => ({ params: { section } }));
 }
-const { section } = Astro.params;
+const section = Astro.params.section as SectionKey;
 const info = SECTIONS[section];
 const posts = (await getPublished()).filter((p) => p.data.section === section);
+const avg = posts.length ? Math.round(posts.reduce((n, p) => n + readingTime(p), 0) / posts.length) : 0;
+const others = (Object.entries(SECTIONS) as [SectionKey, (typeof SECTIONS)[SectionKey]][]).filter(([k]) => k !== section);
+const norm = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 ---
 <Base title={info.name} description={info.desc}>
-  <div class="wrap">
-    <section class="hero compact">
-      <h1>{info.name}</h1>
-      <p>{info.desc}</p>
+  <div style={`--sec:${info.color};--tint:${info.tint}`}>
+    <section class="sec-hero">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="Miga de pan">
+          <ol>
+            <li><a href="/">Inicio</a></li>
+            <li><span aria-current="page">{info.name}</span></li>
+          </ol>
+        </nav>
+        <div class="sec-hero-row">
+          <span class="sec-icon big"><Icon name={section} size={32} /></span>
+          <div>
+            <h1>{info.name}</h1>
+            <p>{info.desc}</p>
+            {posts.length > 0 && (
+              <p class="sec-stats">
+                <span><Icon name="book" size={18} />{posts.length} {posts.length === 1 ? 'guía' : 'guías'}</span>
+                <span><Icon name="clock" size={18} />{avg} min de lectura de media</span>
+              </p>
+            )}
+          </div>
+        </div>
+      </div>
     </section>
-    {posts.length ? (
-      <>
-        <h2 class="sr-only">Guías de {info.name}</h2>
-        <div class="posts spaced">{posts.map((p) => <PostCard post={p} />)}</div>
-      </>
-    ) : (
-      <div class="empty spaced">Aún no hay guías en esta sección. Estamos en ello.</div>
-    )}
+
+    <div class="wrap">
+      {posts.length ? (
+        <>
+          <div class="filter" data-filter hidden>
+            <div class="filter-box">
+              <label for="filtro">Filtra las guías de esta sección</label>
+              <div class="filter-field">
+                <Icon name="search" size={20} />
+                <input id="filtro" type="search" autocomplete="off" placeholder={`Escribe una palabra: ${info.hint}`} aria-describedby="filtro-estado" />
+              </div>
+            </div>
+            <p class="filter-status" id="filtro-estado" role="status" aria-live="polite"></p>
+          </div>
+          <h2 class="sr-only">Guías de {info.name}</h2>
+          <div class="grid sec-list" id="lista">
+            {posts.map((p) => (
+              <div data-text={norm(`${p.data.title} ${p.data.description}`)} style="display:contents">
+                <GuideCard post={p} tag={false} />
+              </div>
+            ))}
+          </div>
+          <div class="empty" id="sin-resultados" hidden>
+            No hay guías con esa palabra en esta sección. Prueba con otra o usa el
+            <button type="button" class="linklike" data-search-open hidden>buscador general</button><noscript>buscador general</noscript>.
+          </div>
+        </>
+      ) : (
+        <div class="empty">Aún no hay guías en esta sección. Estamos en ello.</div>
+      )}
+
+      <section class="block" aria-labelledby="otras">
+        <div class="block-head"><h2 id="otras">Otras secciones</h2></div>
+        <ul class="other-secs">
+          {others.map(([key, s]) => (
+            <li>
+              <a class="path" href={`/${key}`} style={`--sec:${s.color};--tint:${s.tint}`}>
+                <span class="sec-icon"><Icon name={key} size={22} /></span>
+                <span class="path-text"><strong>{s.name}</strong><span>{s.summary}</span></span>
+                <Icon name="arrow" size={20} class="path-go" />
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    </div>
   </div>
 </Base>
+
+<script>
+  const box = document.querySelector<HTMLElement>('[data-filter]');
+  const input = document.getElementById('filtro') as HTMLInputElement | null;
+  const items = [...document.querySelectorAll<HTMLElement>('#lista > [data-text]')];
+  const status = document.getElementById('filtro-estado');
+  const none = document.getElementById('sin-resultados');
+  if (box && input && status && none) {
+    box.hidden = false;
+    const norm = (s: string) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+    input.addEventListener('input', () => {
+      const words = norm(input.value.trim()).split(/\s+/).filter(Boolean);
+      let shown = 0;
+      for (const el of items) {
+        const ok = words.every((w) => el.dataset.text!.includes(w));
+        el.hidden = !ok;
+        if (ok) shown++;
+      }
+      none.hidden = shown > 0;
+      status.textContent = words.length ? `${shown} de ${items.length} guías` : '';
+    });
+  }
+</script>

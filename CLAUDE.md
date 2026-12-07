@@ -27,7 +27,7 @@ Astro 5 estático: content collections (glob loader + zod), @astrojs/sitemap, @a
 Frontmatter: `title`, `description` (máx. 170 caracteres), `section` (estudiantes | negocios | dia-a-dia), `pubDate`, `updatedDate?`, `draft` (por defecto true).
 `getPublished()` (src/lib/posts.ts) muestra solo `!draft && pubDate <= ahora`. Una fecha futura programa la publicación; el workflow diario reconstruye la web para que salga ese día.
 
-Archivos clave: `src/consts.ts` (SITE y SECTIONS), `src/content.config.ts`, `src/layouts/Base.astro`, `src/components/CookieBanner.astro` (carga el script de AdSense solo tras consentimiento y si `adsenseId` está definido), páginas legales (privacidad, cookies, aviso-legal), `public/robots.txt`, `public/ads.txt`.
+Archivos clave: `src/consts.ts` (SITE, SECTIONS con colores, y FEATURED/QUICK: guías elegidas para la portada), `src/components/Search.astro` (buscador; índice en `src/pages/buscar.json.ts`), `src/components/GuideCard.astro`, `src/content.config.ts`, `src/layouts/Base.astro`, `src/components/CookieBanner.astro` (carga el script de AdSense solo tras consentimiento y si `adsenseId` está definido), páginas legales (privacidad, cookies, aviso-legal), `public/robots.txt`, `public/ads.txt`.
 `CALENDARIO_CONTENIDO.md` lista los 30 temas.
 
 ## Estándar de calidad de los artículos (importante para AdSense)

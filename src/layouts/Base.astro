@@ -1,7 +1,12 @@
 ---
+import '@fontsource-variable/plus-jakarta-sans';
+import '@fontsource-variable/source-serif-4/opsz.css';
+import '@fontsource-variable/source-serif-4/opsz-italic.css';
 import '../styles/global.css';
 import { SITE, SECTIONS } from '../consts';
 import CookieBanner from '../components/CookieBanner.astro';
+import Search from '../components/Search.astro';
+import Icon from '../components/Icon.astro';
 
 interface Props {
   title?: string;
@@ -14,12 +19,15 @@ interface Props {
 const { title, description = SITE.description, type = 'website', pubDate, updatedDate, noindex = false } = Astro.props;
 const fullTitle = title ? `${title} | ${SITE.name}` : `${SITE.name}: ${SITE.tagline}`;
 const canonical = new URL(Astro.url.pathname, SITE.url).href;
+const path = Astro.url.pathname.replace(/\/$/, '');
+const year = new Date().getFullYear();
 ---
 <!doctype html>
 <html lang="es">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#FAF8F4" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
@@ -41,25 +49,67 @@ const canonical = new URL(Astro.url.pathname, SITE.url).href;
     <a class="skip" href="#contenido">Saltar al contenido</a>
     <CookieBanner />
     <header class="site">
-      <div class="wrap">
-        <a class="logo" href="/" aria-label="Atajia, ir al inicio">atajia<span aria-hidden="true">.</span></a>
-        <nav class="main" aria-label="Principal">
-          {Object.entries(SECTIONS).map(([key, s]) => <a href={`/${key}`}>{s.name}</a>)}
+      <div class="wrap head">
+        <a class="logo" href="/" aria-label="Atajia, ir al inicio">
+          <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+            <rect width="32" height="32" rx="8" fill="#E8590C" />
+            <path d="M9.5 22.5h13v-13" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="2" stroke-dasharray="2 3" stroke-linecap="round" />
+            <path d="M9.5 22.5 22.5 9.5M14 9.5h8.5V18" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span class="logo-word">atajia</span>
+        </a>
+        <nav class="main" aria-label="Secciones">
+          {Object.entries(SECTIONS).map(([key, s]) => {
+            const here = path === `/${key}`;
+            const inside = path.startsWith(`/${key}/`);
+            return (
+              <a href={`/${key}`} style={`--sec:${s.color}`} aria-current={here ? 'page' : inside ? 'true' : undefined}>
+                <span class="nav-dot" aria-hidden="true"></span>{s.short}
+              </a>
+            );
+          })}
         </nav>
+        <button type="button" class="search-btn" data-search-open hidden aria-label="Buscar guías">
+          <Icon name="search" size={19} /><span class="search-btn-text">Buscar</span><kbd aria-hidden="true">/</kbd>
+        </button>
       </div>
     </header>
     <main id="contenido" tabindex="-1"><slot /></main>
     <footer class="site">
-      <div class="wrap">
-        <div>© {new Date().getFullYear()} {SITE.name}. Hecho para ahorrarte tiempo.</div>
-        <div>
-          <a href="/sobre-atajia">Sobre Atajia</a>
-          <a href="/contacto">Contacto</a>
-          <a href="/privacidad">Privacidad</a>
-          <a href="/cookies">Cookies</a>
-          <a href="/aviso-legal">Aviso legal</a>
+      <div class="wrap foot">
+        <div class="foot-brand">
+          <a class="logo logo-invert" href="/" aria-label="Atajia, ir al inicio">
+            <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+              <rect width="32" height="32" rx="8" fill="#E8590C" />
+              <path d="M9.5 22.5 22.5 9.5M14 9.5h8.5V18" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <span class="logo-word">atajia</span>
+          </a>
+          <p>{SITE.description}</p>
         </div>
+        <nav class="foot-col" aria-label="Secciones (pie)">
+          <h2>Secciones</h2>
+          <ul>{Object.entries(SECTIONS).map(([key, s]) => <li><a href={`/${key}`}>{s.name}</a></li>)}</ul>
+        </nav>
+        <nav class="foot-col" aria-label="Sobre Atajia">
+          <h2>Atajia</h2>
+          <ul>
+            <li><a href="/sobre-atajia">Cómo trabajamos</a></li>
+            <li><a href="/contacto">Contacto</a></li>
+            <li><a href="/rss.xml">RSS</a></li>
+          </ul>
+        </nav>
+        <nav class="foot-col" aria-label="Información legal">
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="/aviso-legal">Aviso legal</a></li>
+            <li><a href="/privacidad">Privacidad</a></li>
+            <li><a href="/cookies">Cookies</a></li>
+          </ul>
+        </nav>
       </div>
+      <div class="wrap foot-base">© {year} {SITE.name}. Hecho para ahorrarte tiempo.</div>
     </footer>
+    <Search />
   </body>
 </html>
