@@ -1,0 +1,45 @@
+# Revisa cada lunes los enlaces externos de los artículos (sobre todo los de "Fuentes").
+# Si alguno falla, abre un aviso (issue) en GitHub con la lista para revisarlo.
+# Acepta 403 y 429 porque muchas webs oficiales bloquean a los robots aunque el enlace funcione.
+# Los enlaces internos (/seccion/slug) los revisa "npm run check".
+
+name: Revisar enlaces de las fuentes
+
+on:
+  schedule:
+    - cron: "0 7 * * 1" # lunes, 07:00 UTC
+  workflow_dispatch: # permite lanzarlo a mano desde la pestaña Actions
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  enlaces:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Comprobar enlaces
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress
+            --scheme https --scheme http
+            --max-concurrency 4
+            --timeout 30
+            --max-retries 2
+            --accept '100..=103,200..=299,403,429'
+            --user-agent 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
+            'src/content/posts/*.md'
+          fail: false
+
+      - name: Abrir aviso si hay enlaces rotos
+        if: steps.lychee.outputs.exit_code != 0
+        uses: peter-evans/create-issue-from-file@v5
+        with:
+          title: "Enlaces rotos en los artículos (${{ github.run_id }})"
+          content-filepath: ./lychee/out.md
+          labels: enlaces-rotos

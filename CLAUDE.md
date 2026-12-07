@@ -39,6 +39,12 @@ Google penaliza el contenido de IA producido en masa y de poco valor. Cada artí
 - Revisión y aprobación del dueño antes de poner `draft: false`.
 - Ritmo sostenible: 2-3 artículos nuevos por semana, no volcados masivos.
 
+## Automatizaciones
+- `npm run check` (`scripts/check-posts.mjs`): revisa palabras, descripción, secciones obligatorias, enlaces de Fuentes y enlaces internos. `npm run check -- <archivo>` para uno solo. Avisa (nota) si hay menos de 2 o más de 4 enlaces internos.
+- Skill del proyecto `nuevo-articulo` (`.claude/skills/nuevo-articulo/SKILL.md`): proceso completo para redactar una guía y dejarla en `draft: true`.
+- Hook en `.claude/settings.json`: antes de cualquier `git push`, ejecuta `npm run build` y bloquea la subida si falla.
+- `.github/workflows/enlaces.yml`: cada lunes revisa los enlaces externos de los artículos y abre un issue en GitHub si alguno falla (acepta 403/429, que suelen ser bloqueos a robots).
+
 ## Pendientes (por orden de prioridad)
 1. Solicitar AdSense cuando Search Console muestre páginas indexadas (pasos de datos personales y bancarios los hace el dueño). Después poner el ID de editor en `adsenseId` (`src/consts.ts`) y en `public/ads.txt`.
 2. Redactar 2-3 artículos nuevos por semana, con investigación y fuentes oficiales, para aprobación del dueño.
