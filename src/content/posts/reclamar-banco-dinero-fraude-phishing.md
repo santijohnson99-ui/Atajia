@@ -4,7 +4,7 @@ seoTitle: "Cómo reclamar al banco el dinero de un fraude"
 description: "Si te han quitado dinero de la cuenta o la tarjeta: qué dice la ley, cómo pedir la devolución por escrito y cuándo acudir al Banco de España."
 section: dia-a-dia
 pubDate: 2026-12-11
-draft: true
+draft: false
 ---
 
 Si alguien ha sacado dinero de tu cuenta o ha usado tu tarjeta sin tu permiso, la ley obliga al banco a devolverte el importe de inmediato, como tarde al final del día hábil siguiente a que se lo comuniques. La única excepción es que tenga motivos razonables para sospechar que el fraude lo has cometido tú y lo comunique por escrito al Banco de España. Avisa sin demora y, como máximo, en los 13 meses siguientes al cargo. Si el banco no te lo devuelve, reclama por escrito a su servicio de atención al cliente y, si no responde en 15 días hábiles o la respuesta no te convence, acude al Banco de España.

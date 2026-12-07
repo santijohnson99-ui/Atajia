@@ -4,7 +4,7 @@ seoTitle: "Deducir ChatGPT y otras IA siendo autónomo: IRPF e IVA"
 description: "Cuándo puedes deducir en IRPF e IVA una suscripción de IA, qué factura necesitas, qué pasa si la usas también para lo personal y si el proveedor es extranjero."
 section: negocios
 pubDate: 2026-12-14
-draft: true
+draft: false
 ---
 
 Si eres autónomo en estimación directa, puedes deducir en el IRPF una suscripción de IA (ChatGPT, Claude, Gemini, Copilot u otra) cuando esté vinculada a tu actividad, tengas una factura que cumpla los requisitos y la anotes en tus libros. Para deducir también el IVA, Hacienda exige además que el servicio se use **directa y exclusivamente** en tu actividad: si lo usas también para tus cosas, el IVA no es deducible. Y como muchas de estas empresas facturan desde otro país, normalmente tendrás que declarar el IVA tú mismo por inversión del sujeto pasivo en el modelo 303.

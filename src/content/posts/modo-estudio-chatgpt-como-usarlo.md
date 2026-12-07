@@ -4,7 +4,7 @@ seoTitle: "Modo estudio de ChatGPT: qué es y cómo activarlo"
 description: "Qué hace el modo estudio de ChatGPT, cómo activarlo en el ordenador y el móvil, cinco formas de usarlo para aprender de verdad y sus límites."
 section: estudiantes
 pubDate: 2026-12-09
-draft: true
+draft: false
 ---
 
 El modo estudio es una forma de usar ChatGPT en la que, en lugar de darte la respuesta final sin más, te hace preguntas, te da pistas, te explica paso a paso y comprueba si lo has entendido. Se activa escribiendo **@study** al principio del mensaje o desde el botón **+**, y según la ayuda de OpenAI está disponible en todos los planes de ChatGPT, en la web y en las apps de iOS y Android. Es útil para entender un tema o preparar un examen, pero no es infalible: puede equivocarse y a veces da la respuesta directamente.
