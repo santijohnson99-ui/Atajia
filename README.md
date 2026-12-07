@@ -19,5 +19,9 @@ Sitio estático hecho con Astro. Los artículos son archivos Markdown en `src/co
 - `src/pages/aviso-legal.astro`: completa los campos `[COMPLETAR]` con tus datos reales (obligatorio por ley).
 
 ## Despliegue (Cloudflare Pages)
-Secrets necesarios en GitHub (Settings → Secrets → Actions):
-`CLOUDFLARE_API_TOKEN` y `CLOUDFLARE_ACCOUNT_ID`.
+Cloudflare Pages (proyecto `atajia`) compila y publica solo cada vez que se hace push a `main`.
+
+Para los artículos programados, `.github/workflows/deploy.yml` reconstruye la web cada día
+a las 05:00 UTC llamando a un Deploy Hook de Cloudflare. Necesita un secreto en GitHub
+(Settings → Secrets and variables → Actions): `CF_DEPLOY_HOOK`, con la URL del Deploy Hook
+(Cloudflare → Workers & Pages → atajia → Settings → Deploy Hooks).

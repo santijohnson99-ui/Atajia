@@ -1,0 +1,31 @@
+# Reconstruye la web cada día para publicar los artículos programados
+# (los que tienen draft: false y una pubDate que ya ha llegado).
+# Llama al Deploy Hook "github-cron-diario" del proyecto atajia de Cloudflare Pages.
+# Necesita el secreto de GitHub CF_DEPLOY_HOOK con la URL del Deploy Hook.
+
+name: Publicar artículos programados
+
+on:
+  schedule:
+    # 05:00 UTC = 06:00 en invierno y 07:00 en verano (hora de España).
+    # Las pubDate sin hora se leen como medianoche UTC, así que ese día ya cuenta.
+    - cron: "0 5 * * *"
+  workflow_dispatch: # permite lanzarlo a mano desde la pestaña Actions
+
+permissions: {}
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Lanzar despliegue en Cloudflare Pages
+        env:
+          CF_DEPLOY_HOOK: ${{ secrets.CF_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$CF_DEPLOY_HOOK" ]; then
+            echo "::error::Falta el secreto CF_DEPLOY_HOOK (Settings > Secrets and variables > Actions)."
+            exit 1
+          fi
+          curl --fail --silent --show-error --retry 3 --retry-delay 10 -X POST "$CF_DEPLOY_HOOK" -o /dev/null
+          echo "Despliegue solicitado a Cloudflare Pages."

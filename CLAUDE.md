@@ -3,12 +3,13 @@
 Blog en español (España) monetizado con Google AdSense. Lo opera Claude con revisión humana del dueño. El objetivo es que requiera poca atención del dueño.
 
 ## Estado actual (7 dic 2026)
-- Web EN PRODUCCIÓN: https://atajia.es (www redirige a atajia.es con regla 301 de Cloudflare).
-- Hosting: Cloudflare Pages (proyecto `atajia-web`, https://atajia-web.pages.dev, con los dominios atajia.es y www.atajia.es), despliegue automático al hacer push a `main`. El 7 dic 2026 sustituyó al proyecto `atajia`, que se quedó enlazado al repo borrado y se eliminó. Build `npm run build`, salida `dist`, directorio raíz vacío (la raíz del repo), NODE_VERSION=22.
+- Web EN PRODUCCIÓN: https://atajia.es (www redirige a atajia.es con la Redirect Rule "Redirect from WWW to root" de Cloudflare, 301, conserva ruta y parámetros; http redirige a https).
+- Hosting: Cloudflare Pages, proyecto `atajia` (dominio interno https://atajia-web.pages.dev, porque se creó como `atajia-web` y luego se renombró; renombrar no cambia ese dominio). Tiene los dominios atajia.es y www.atajia.es. Despliegue automático al hacer push a `main`. El 7 dic 2026 sustituyó al proyecto original, que se quedó enlazado al repo borrado y se eliminó. Build `npm run build`, salida `dist`, directorio raíz vacío (la raíz del repo), NODE_VERSION=22.
 - Repo: github.com/santijohnson99-ui/Atajia (privado). El código está en la RAÍZ del repo. El 7 dic 2026 el dueño borró y volvió a crear el repo con este nombre para quitar la antigua subcarpeta `atajia/`; la app de GitHub "Cloudflare Workers and Pages" se reinstaló con acceso solo a este repo.
 - Copia local: `C:\Users\Santi\Proyectos\Atajia`. Git usa la cuenta `santijohnson99-ui` para este repo (en el ordenador hay otra cuenta, `hispaorg`, para otros proyectos).
 - DNS en Cloudflare (plan Free). Dominio comprado en OVH, nameservers apuntados a Cloudflare.
-- Correo: Cloudflare Email Routing, hola@atajia.es reenvía a la cuenta Gmail del dueño. La verificación del destino puede estar pendiente de que el dueño pulse el enlace.
+- Correo: Cloudflare Email Routing, hola@atajia.es reenvía a la cuenta Gmail del dueño (destino verificado). MX, SPF y DKIM publicados; catch-all desactivado. Sin DMARC todavía.
+- Publicación programada: `.github/workflows/deploy.yml` se ejecuta cada día a las 05:00 UTC y hace POST al Deploy Hook `github-cron-diario` del proyecto, guardado en el secreto de GitHub `CF_DEPLOY_HOOK`. También se puede lanzar a mano desde la pestaña Actions.
 - Google Search Console: propiedad de dominio verificada (registro TXT en DNS) y sitemap enviado: https://atajia.es/sitemap-index.xml
 - 30 artículos publicados (todos `draft: false`, revisados y aprobados por el dueño).
 - AdSense: NO solicitado todavía. `adsenseId` vacío en `src/consts.ts` y `ads.txt` con marcador.
@@ -24,7 +25,7 @@ Blog en español (España) monetizado con Google AdSense. Lo opera Claude con re
 Astro 5 estático: content collections (glob loader + zod), @astrojs/sitemap, @astrojs/rss. Artículos en `src/content/posts/*.md`.
 
 Frontmatter: `title`, `description` (máx. 170 caracteres), `section` (estudiantes | negocios | dia-a-dia), `pubDate`, `updatedDate?`, `draft` (por defecto true).
-`getPublished()` (src/lib/posts.ts) muestra solo `!draft && pubDate <= ahora`. Una fecha futura programa la publicación, pero necesita un rebuild diario (ver pendientes).
+`getPublished()` (src/lib/posts.ts) muestra solo `!draft && pubDate <= ahora`. Una fecha futura programa la publicación; el workflow diario reconstruye la web para que salga ese día.
 
 Archivos clave: `src/consts.ts` (SITE y SECTIONS), `src/content.config.ts`, `src/layouts/Base.astro`, `src/components/CookieBanner.astro` (carga el script de AdSense solo tras consentimiento y si `adsenseId` está definido), páginas legales (privacidad, cookies, aviso-legal), `public/robots.txt`, `public/ads.txt`.
 `CALENDARIO_CONTENIDO.md` lista los 30 temas.
@@ -38,7 +39,7 @@ Google penaliza el contenido de IA producido en masa y de poco valor. Cada artí
 - Ritmo sostenible: 2-3 artículos nuevos por semana, no volcados masivos.
 
 ## Pendientes (por orden de prioridad)
-1. Crear el workflow `.github/workflows/deploy.yml` en la raíz del repo (se perdió al recrear el repo). Es un cron diario que hace POST a un Deploy Hook de Cloudflare. Falta crear el Deploy Hook en Cloudflare Pages (Settings > Builds > Deploy hooks) y el secreto de GitHub `CF_DEPLOY_HOOK`. Solo hace falta para publicar artículos programados.
+1. Comprobar que el workflow diario funciona: el dueño debe guardar la URL del Deploy Hook en el secreto `CF_DEPLOY_HOOK` (Claude no introduce secretos) y lanzarlo una vez a mano.
 2. Solicitar AdSense cuando Search Console muestre páginas indexadas (pasos de datos personales y bancarios los hace el dueño). Después poner el ID de editor en `adsenseId` (`src/consts.ts`) y en `public/ads.txt`.
 3. Redactar 2-3 artículos nuevos por semana, con investigación y fuentes oficiales, para aprobación del dueño.
 4. Revisar con calma los enlaces de "Fuentes" de los 30 artículos (se comprobaron solo con WebFetch) y actualizar los de herramientas que cambien.
