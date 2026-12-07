@@ -1,0 +1,36 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE, SECTIONS } from '../consts';
+---
+<Base title="Sobre Atajia" description="Qué es Atajia, a quién ayuda y cómo trabajamos.">
+  <div class="read page">
+    <h1>Sobre Atajia</h1>
+    <p>
+      <strong>Atajia</strong> nace de una idea sencilla: la tecnología y la inteligencia artificial
+      deberían ahorrarte tiempo, no complicarte la vida. Aquí encontrarás guías prácticas, paso a paso
+      y en español, para sacar partido a las herramientas digitales sin necesidad de ser un experto.
+    </p>
+    <h2>A quién ayudamos</h2>
+    <ul>
+      {Object.values(SECTIONS).map((s) => <li><strong>{s.name}:</strong> {s.desc}</li>)}
+    </ul>
+    <h2>Cómo trabajamos</h2>
+    <p>
+      Nos apoyamos en herramientas de inteligencia artificial para investigar y redactar borradores,
+      pero cada guía se revisa, se contrasta con fuentes oficiales o con la documentación de las propias
+      herramientas y se corrige a mano antes de publicarse. Cuando algo cambia, actualizamos el artículo
+      e indicamos la fecha de actualización.
+    </p>
+    <p>
+      Si ves un error o una información desfasada, escríbenos a
+      <a href={`mailto:${SITE.email}`}>{SITE.email}</a> y lo corregiremos.
+    </p>
+    <h2>Publicidad e independencia</h2>
+    <p>
+      Atajia se financia con publicidad (Google AdSense). Los anuncios no influyen en lo que
+      recomendamos. Si algún día incluimos enlaces de afiliación, lo indicaremos claramente en el propio
+      artículo.
+    </p>
+    <p>— {SITE.author}</p>
+  </div>
+</Base>

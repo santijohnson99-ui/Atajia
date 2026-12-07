@@ -1,0 +1,39 @@
+---
+import { SITE } from '../consts';
+---
+<div id="cookie-banner" role="dialog" aria-live="polite" aria-label="Aviso de cookies">
+  <strong>Tu privacidad importa.</strong>
+  Usamos cookies propias necesarias y, solo si aceptas, cookies de terceros para publicidad
+  (Google AdSense). Más información en la <a href="/cookies">política de cookies</a>.
+  <div class="btns">
+    <button class="ok" id="ck-accept" type="button">Aceptar</button>
+    <button id="ck-reject" type="button">Rechazar</button>
+  </div>
+</div>
+
+<script define:vars={{ adsenseId: SITE.adsenseId }}>
+  (function () {
+    var KEY = 'atajia_consent';
+    var banner = document.getElementById('cookie-banner');
+    function loadAds() {
+      if (!adsenseId || document.getElementById('adsense-js')) return;
+      var s = document.createElement('script');
+      s.id = 'adsense-js';
+      s.async = true;
+      s.crossOrigin = 'anonymous';
+      s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + adsenseId;
+      document.head.appendChild(s);
+    }
+    var saved = null;
+    try { saved = localStorage.getItem(KEY); } catch (e) {}
+    if (saved === 'yes') { loadAds(); }
+    else if (saved !== 'no') { banner.style.display = 'block'; }
+    function choose(v) {
+      try { localStorage.setItem(KEY, v); } catch (e) {}
+      banner.style.display = 'none';
+      if (v === 'yes') loadAds();
+    }
+    document.getElementById('ck-accept').addEventListener('click', function () { choose('yes'); });
+    document.getElementById('ck-reject').addEventListener('click', function () { choose('no'); });
+  })();
+</script>

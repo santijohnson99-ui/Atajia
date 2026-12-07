@@ -1,0 +1,18 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../consts';
+---
+<Base title="Contacto" description="Cómo ponerte en contacto con Atajia.">
+  <div class="read page">
+    <h1>Contacto</h1>
+    <p>
+      ¿Una duda, una corrección o una propuesta? Escríbenos a
+      <a href={`mailto:${SITE.email}`}>{SITE.email}</a>. Leemos todos los mensajes y respondemos lo
+      antes posible, normalmente en unos días.
+    </p>
+    <p>
+      Por favor, ten en cuenta que no ofrecemos asesoramiento legal, fiscal ni médico personalizado.
+      Para esos casos, consulta con un profesional.
+    </p>
+  </div>
+</Base>

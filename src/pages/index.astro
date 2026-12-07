@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+import PostCard from '../components/PostCard.astro';
+import { SITE, SECTIONS } from '../consts';
+import { getPublished } from '../lib/posts';
+const posts = (await getPublished()).slice(0, 12);
+---
+<Base>
+  <div class="wrap">
+    <section class="hero">
+      <h1>Haz más en menos tiempo con la tecnología y la IA.</h1>
+      <p>{SITE.description}</p>
+    </section>
+    <div class="sections">
+      {Object.entries(SECTIONS).map(([key, s]) => (
+        <a class="sec-card" href={`/${key}`}>
+          <h3>{s.name}</h3>
+          <p>{s.desc}</p>
+        </a>
+      ))}
+    </div>
+    <h2 class="block">Lo último</h2>
+    {posts.length ? (
+      <div class="posts">{posts.map((p) => <PostCard post={p} />)}</div>
+    ) : (
+      <div class="empty">Estamos preparando las primeras guías. Vuelve pronto.</div>
+    )}
+  </div>
+</Base>

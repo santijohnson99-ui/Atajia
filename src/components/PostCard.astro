@@ -1,0 +1,13 @@
+---
+import { SECTIONS } from '../consts';
+import { fmtDate } from '../lib/posts';
+const { post } = Astro.props;
+const { title, description, section, pubDate } = post.data;
+const href = `/${section}/${post.id}`;
+---
+<article class="post-card">
+  <a class="tag" href={`/${section}`}>{SECTIONS[section].name}</a>
+  <h3><a href={href}>{title}</a></h3>
+  <p>{description}</p>
+  <time datetime={pubDate.toISOString()}>{fmtDate(pubDate)}</time>
+</article>

@@ -1,0 +1,43 @@
+---
+import Base from '../../layouts/Base.astro';
+import { render } from 'astro:content';
+import { SITE, SECTIONS } from '../../consts';
+import { getPublished, fmtDate } from '../../lib/posts';
+
+export async function getStaticPaths() {
+  const posts = await getPublished();
+  return posts.map((post) => ({
+    params: { section: post.data.section, slug: post.id },
+    props: { post },
+  }));
+}
+const { post } = Astro.props;
+const { title, description, section, pubDate, updatedDate } = post.data;
+const { Content } = await render(post);
+const url = `${SITE.url}/${section}/${post.id}`;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: title,
+  description,
+  datePublished: pubDate.toISOString(),
+  dateModified: (updatedDate ?? pubDate).toISOString(),
+  author: { '@type': 'Person', name: SITE.author },
+  publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+  mainEntityOfPage: url,
+};
+---
+<Base title={title} description={description} type="article" pubDate={pubDate} updatedDate={updatedDate}>
+  <script type="application/ld+json" slot="head" set:html={JSON.stringify(jsonLd)} />
+  <div class="read">
+    <article class="post">
+      <div class="crumbs"><a href="/">Inicio</a> › <a href={`/${section}`}>{SECTIONS[section].name}</a></div>
+      <h1>{title}</h1>
+      <div class="meta">
+        Por {SITE.author} · <time datetime={pubDate.toISOString()}>{fmtDate(pubDate)}</time>
+        {updatedDate && <> · Actualizado el {fmtDate(updatedDate)}</>}
+      </div>
+      <Content />
+    </article>
+  </div>
+</Base>

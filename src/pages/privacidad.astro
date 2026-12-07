@@ -1,0 +1,49 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../consts';
+---
+<Base title="Política de privacidad" description="Cómo tratamos tus datos personales en Atajia.">
+  <div class="read page">
+    <h1>Política de privacidad</h1>
+    <p><em>Última actualización: diciembre de 2026.</em></p>
+
+    <h2>1. Responsable del tratamiento</h2>
+    <p>
+      El responsable de este sitio web es el titular indicado en el <a href="/aviso-legal">Aviso legal</a>.
+      Contacto: <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.
+    </p>
+
+    <h2>2. Qué datos tratamos</h2>
+    <ul>
+      <li><strong>Navegación:</strong> datos técnicos básicos (dirección IP, navegador, páginas visitadas) que generan los servidores de alojamiento para el funcionamiento y la seguridad del sitio.</li>
+      <li><strong>Correo electrónico:</strong> si nos escribes, usaremos tu mensaje y tu dirección únicamente para responderte.</li>
+      <li><strong>Publicidad:</strong> si aceptas las cookies publicitarias, Google AdSense y sus socios pueden tratar identificadores y datos de navegación para mostrar anuncios. Consulta la <a href="/cookies">política de cookies</a>.</li>
+    </ul>
+
+    <h2>3. Finalidad y base legal</h2>
+    <ul>
+      <li>Atender tus consultas: interés legítimo / consentimiento al escribirnos.</li>
+      <li>Seguridad y funcionamiento del sitio: interés legítimo.</li>
+      <li>Publicidad personalizada: tu consentimiento, que puedes retirar en cualquier momento.</li>
+    </ul>
+
+    <h2>4. Destinatarios</h2>
+    <p>
+      Tus datos pueden ser tratados por proveedores que nos prestan servicios (alojamiento y red de
+      distribución de contenidos) y, si lo aceptas, por Google como proveedor de publicidad. No vendemos
+      tus datos. Algunos proveedores están situados fuera del Espacio Económico Europeo y aplican las
+      garantías previstas en el RGPD.
+    </p>
+
+    <h2>5. Conservación</h2>
+    <p>Conservamos tus datos solo el tiempo necesario para la finalidad para la que se recogieron y para cumplir obligaciones legales.</p>
+
+    <h2>6. Tus derechos</h2>
+    <p>
+      Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y
+      portabilidad escribiendo a <a href={`mailto:${SITE.email}`}>{SITE.email}</a>. Si consideras que
+      no hemos tratado tus datos correctamente, puedes presentar una reclamación ante la
+      <a href="https://www.aepd.es" rel="noopener">Agencia Española de Protección de Datos</a>.
+    </p>
+  </div>
+</Base>
