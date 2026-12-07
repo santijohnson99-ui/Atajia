@@ -1,7 +1,10 @@
 # Revisa cada lunes los enlaces externos de los artículos (sobre todo los de "Fuentes").
 # Si alguno falla, abre un aviso (issue) en GitHub con la lista para revisarlo.
 # Acepta 403 y 429 porque muchas webs oficiales bloquean a los robots aunque el enlace funcione.
-# Los enlaces internos (/seccion/slug) los revisa "npm run check".
+# Los enlaces internos (/seccion/slug) los revisa "npm run check": aquí se resuelven como
+# archivos locales y se descartan con --scheme.
+# Excluidos: incibe.es (no responde a los servidores de GitHub, aunque funciona) y el DOI
+# de ejemplo de la guía de APA.
 
 name: Revisar enlaces de las fuentes
 
@@ -28,6 +31,9 @@ jobs:
           args: >-
             --no-progress
             --scheme https --scheme http
+            --root-dir '${{ github.workspace }}'
+            --exclude '^https?://(www\.)?incibe\.es'
+            --exclude '^https://doi\.org/xxxx$'
             --max-concurrency 4
             --timeout 30
             --max-retries 2
