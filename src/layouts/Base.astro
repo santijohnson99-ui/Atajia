@@ -20,9 +20,12 @@ const { title, description = SITE.description, type = 'website', pubDate, update
 // Google corta los títulos a unos 60 caracteres: el sufijo de marca solo se añade si cabe.
 const withBrand = title ? `${title} | ${SITE.name}` : '';
 const fullTitle = !title ? `${SITE.name}: guías de IA y tecnología, paso a paso` : withBrand.length <= 60 ? withBrand : title;
-const canonical = new URL(Astro.url.pathname, SITE.url).href;
+// Con build.format 'file' el pathname del build acaba en .html: se quita para que
+// la canónica y el menú usen la URL pública (/seccion/slug).
+const cleanPath = Astro.url.pathname.replace(/\.html$/, '').replace(/\/index$/, '/') || '/';
+const canonical = new URL(cleanPath, SITE.url).href;
 const ogImage = new URL('/og.png', SITE.url).href;
-const path = Astro.url.pathname.replace(/\/$/, '');
+const path = cleanPath.replace(/\/$/, '');
 const year = new Date().getFullYear();
 ---
 <!doctype html>
