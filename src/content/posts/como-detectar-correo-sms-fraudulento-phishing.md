@@ -1,5 +1,6 @@
 ---
 title: "Cómo detectar un correo o SMS fraudulento (phishing) y qué hacer"
+seoTitle: "Cómo detectar un correo o SMS fraudulento (phishing)"
 description: "Reconoce las señales de un phishing por correo o SMS, qué hacer si ya has pulsado el enlace y dónde pedir ayuda en España: INCIBE 017, policía y tu banco."
 section: dia-a-dia
 pubDate: 2026-12-07

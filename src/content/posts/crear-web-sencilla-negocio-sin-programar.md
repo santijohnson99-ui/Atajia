@@ -1,5 +1,6 @@
 ---
 title: "Cómo crear una web sencilla para tu negocio sin saber programar"
+seoTitle: "Cómo crear una web para tu negocio sin programar"
 description: "Elige entre constructor web, WordPress o sitio estático, registra tu dominio y publica con aviso legal, privacidad y cookies en regla. Guía para autónomos."
 section: negocios
 pubDate: 2026-12-07

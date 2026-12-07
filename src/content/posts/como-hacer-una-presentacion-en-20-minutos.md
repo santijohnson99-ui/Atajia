@@ -1,5 +1,6 @@
 ---
 title: "Cómo hacer una presentación en 20 minutos con herramientas gratuitas"
+seoTitle: "Cómo hacer una presentación en 20 minutos gratis"
 description: "Método paso a paso para preparar una presentación en 20 minutos con PowerPoint online, Google Slides, Canva o LibreOffice Impress, usando la IA para el esquema."
 section: estudiantes
 pubDate: 2026-12-07

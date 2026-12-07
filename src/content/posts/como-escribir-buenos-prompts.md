@@ -1,5 +1,6 @@
 ---
 title: "Cómo escribir buenos prompts: una fórmula de 4 partes con ejemplos"
+seoTitle: "Cómo escribir buenos prompts: fórmula de 4 partes"
 description: "Aprende a pedirle cosas a la IA para obtener respuestas útiles a la primera. Fórmula sencilla con ejemplos para estudiar, trabajar y organizar tu día."
 section: dia-a-dia
 pubDate: 2026-12-07

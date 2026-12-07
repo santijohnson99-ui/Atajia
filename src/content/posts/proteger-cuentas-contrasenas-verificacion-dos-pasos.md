@@ -1,5 +1,6 @@
 ---
 title: "Proteger tus cuentas: contraseñas seguras y verificación en dos pasos"
+seoTitle: "Contraseñas seguras y verificación en dos pasos"
 description: "Frases de paso, gestor de contraseñas, 2FA con app o llave de seguridad y passkeys: qué recomiendan INCIBE y NIST y cómo activarlo en Google y Microsoft."
 section: negocios
 pubDate: 2026-12-07

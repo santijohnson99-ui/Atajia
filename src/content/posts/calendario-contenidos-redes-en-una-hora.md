@@ -1,5 +1,6 @@
 ---
 title: "Cómo crear un calendario de contenidos para redes en una hora"
+seoTitle: "Calendario de contenidos para redes en una hora"
 description: "Método en seis pasos para planificar un mes de redes en 60 minutos: pilares, frecuencia realista, plantilla en hoja de cálculo, IA y publicidad en regla."
 section: negocios
 pubDate: 2026-12-07

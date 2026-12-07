@@ -1,5 +1,6 @@
 ---
 title: "5 tareas repetitivas que un autónomo puede automatizar con IA esta semana"
+seoTitle: "5 tareas que un autónomo puede automatizar con IA"
 description: "Correos, presupuestos, redes sociales, reuniones y atención al cliente: cinco tareas que te quitan horas y cómo reducirlas con IA sin complicarte."
 section: negocios
 pubDate: 2026-12-07

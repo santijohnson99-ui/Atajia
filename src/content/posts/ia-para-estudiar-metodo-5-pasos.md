@@ -1,5 +1,6 @@
 ---
 title: "Cómo usar la IA para estudiar mejor (sin que haga el trabajo por ti): método en 5 pasos"
+seoTitle: "Cómo usar la IA para estudiar sin que haga el trabajo por ti"
 description: "Un método sencillo para usar ChatGPT, Gemini o Claude como tutor: resúmenes, preguntas de repaso y explicaciones, sin copiar ni dejar de aprender."
 section: estudiantes
 pubDate: 2026-12-07

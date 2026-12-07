@@ -1,5 +1,6 @@
 ---
 title: "Mapas conceptuales y esquemas: herramientas gratuitas y cómo usarlas"
+seoTitle: "Mapas conceptuales y esquemas: herramientas gratuitas"
 description: "Cómo construir un buen mapa conceptual paso a paso y qué ofrecen gratis CmapTools, diagrams.net, Miro, Xmind, Coggle y Whimsical, según sus webs oficiales."
 section: estudiantes
 pubDate: 2026-12-07

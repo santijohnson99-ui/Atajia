@@ -1,5 +1,6 @@
 ---
 title: "Cómo pasar fotos y archivos del móvil al ordenador de 5 formas"
+seoTitle: "Cómo pasar fotos del móvil al ordenador: 5 formas"
 description: "Cinco maneras de pasar fotos y archivos del móvil al ordenador: cable USB, nube, Quick Share y Bluetooth, AirDrop y apps. Para Android, iPhone, Windows y Mac."
 section: dia-a-dia
 pubDate: 2026-12-07

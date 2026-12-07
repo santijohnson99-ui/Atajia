@@ -1,5 +1,6 @@
 ---
 title: "Las mejores herramientas gratuitas para tomar apuntes en clase"
+seoTitle: "Las mejores herramientas gratis para tomar apuntes"
 description: "Comparamos OneNote, Google Keep, Notion, Obsidian, Joplin y Apple Notas según su documentación oficial para que elijas la que encaja con cómo estudias."
 section: estudiantes
 pubDate: 2026-12-07

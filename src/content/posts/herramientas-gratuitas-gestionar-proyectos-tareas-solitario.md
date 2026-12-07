@@ -1,5 +1,6 @@
 ---
 title: "Herramientas gratuitas para gestionar proyectos y tareas en solitario"
+seoTitle: "Herramientas gratis para gestionar tareas en solitario"
 description: "Qué ofrece el plan gratuito de Trello, Asana, Notion, ClickUp, Todoist, Microsoft To Do y Google Tasks, y cómo organizarte con Kanban y la matriz de Eisenhower."
 section: negocios
 pubDate: 2026-12-07

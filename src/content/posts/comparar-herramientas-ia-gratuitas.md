@@ -1,5 +1,6 @@
 ---
 title: "Cómo comparar herramientas de IA gratuitas: qué sirve para qué"
+seoTitle: "Herramientas de IA gratuitas: qué sirve para qué"
 description: "Criterios para elegir entre ChatGPT, Gemini, Claude, Copilot y otras IA gratis según la tarea, con tabla comparativa y qué datos no deberías compartir."
 section: dia-a-dia
 pubDate: 2026-12-07

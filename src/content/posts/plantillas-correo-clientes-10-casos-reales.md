@@ -1,5 +1,6 @@
 ---
 title: "Plantillas de correo para clientes: 10 casos reales listos para copiar"
+seoTitle: "Plantillas de correo para clientes: 10 casos reales"
 description: "Diez plantillas de correo para autónomos: presupuesto, seguimiento, impago, rechazo, reseña y más, con precauciones de LSSI y RGPD y cómo adaptarlas con IA."
 section: negocios
 pubDate: 2026-12-07

@@ -1,5 +1,6 @@
 ---
 title: "Cómo crear flashcards con IA y repasarlas con repaso espaciado"
+seoTitle: "Cómo crear flashcards con IA y repasarlas en Anki"
 description: "Aprende a generar tarjetas de estudio con IA, revisarlas, importarlas a Anki y repasarlas con repaso espaciado para recordar más con menos horas."
 section: estudiantes
 pubDate: 2026-12-07
