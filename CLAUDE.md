@@ -9,7 +9,7 @@ Blog en español (España) monetizado con Google AdSense. Lo opera Claude con re
 - Copia local: `C:\Users\Santi\Proyectos\Atajia`. Git usa la cuenta `santijohnson99-ui` para este repo (en el ordenador hay otra cuenta, `hispaorg`, para otros proyectos).
 - DNS en Cloudflare (plan Free). Dominio comprado en OVH, nameservers apuntados a Cloudflare.
 - Correo: Cloudflare Email Routing, hola@atajia.es reenvía a la cuenta Gmail del dueño (destino verificado). MX, SPF y DKIM publicados; catch-all desactivado. Sin DMARC todavía.
-- Publicación programada: `.github/workflows/deploy.yml` se ejecuta cada día a las 05:00 UTC y hace POST al Deploy Hook `github-cron-diario` del proyecto, guardado en el secreto de GitHub `CF_DEPLOY_HOOK`. También se puede lanzar a mano desde la pestaña Actions.
+- Publicación programada: `.github/workflows/deploy.yml` se ejecuta cada día a las 05:00 UTC y hace POST al Deploy Hook `github-cron-diario` del proyecto, guardado en el secreto de GitHub `CF_DEPLOY_HOOK` (probado a mano el 7 dic 2026: funciona). También se puede lanzar a mano desde la pestaña Actions.
 - Google Search Console: propiedad de dominio verificada (registro TXT en DNS) y sitemap enviado: https://atajia.es/sitemap-index.xml
 - 30 artículos publicados (todos `draft: false`, revisados y aprobados por el dueño).
 - AdSense: NO solicitado todavía. `adsenseId` vacío en `src/consts.ts` y `ads.txt` con marcador.
@@ -39,11 +39,10 @@ Google penaliza el contenido de IA producido en masa y de poco valor. Cada artí
 - Ritmo sostenible: 2-3 artículos nuevos por semana, no volcados masivos.
 
 ## Pendientes (por orden de prioridad)
-1. Comprobar que el workflow diario funciona: el dueño debe guardar la URL del Deploy Hook en el secreto `CF_DEPLOY_HOOK` (Claude no introduce secretos) y lanzarlo una vez a mano.
-2. Solicitar AdSense cuando Search Console muestre páginas indexadas (pasos de datos personales y bancarios los hace el dueño). Después poner el ID de editor en `adsenseId` (`src/consts.ts`) y en `public/ads.txt`.
-3. Redactar 2-3 artículos nuevos por semana, con investigación y fuentes oficiales, para aprobación del dueño.
-4. Revisar con calma los enlaces de "Fuentes" de los 30 artículos (se comprobaron solo con WebFetch) y actualizar los de herramientas que cambien.
-5. Opcional: registro DMARC para el correo, enlaces internos entre artículos, imágenes propias/OG por artículo.
+1. Solicitar AdSense cuando Search Console muestre páginas indexadas (pasos de datos personales y bancarios los hace el dueño). Después poner el ID de editor en `adsenseId` (`src/consts.ts`) y en `public/ads.txt`.
+2. Redactar 2-3 artículos nuevos por semana, con investigación y fuentes oficiales, para aprobación del dueño.
+3. Revisar con calma los enlaces de "Fuentes" de los 30 artículos (se comprobaron solo con WebFetch) y actualizar los de herramientas que cambien.
+4. Opcional: registro DMARC para el correo, enlaces internos entre artículos, imágenes propias/OG por artículo.
 
 ## Reglas de trabajo
 - Publicar solo contenido aprobado por el dueño. No inventar datos ni fuentes.
