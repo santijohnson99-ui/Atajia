@@ -63,7 +63,7 @@ Ctrl + L en Windows y Comando + L en Mac, según la ayuda de Chrome, seleccionan
 
 ### 9. Bloquear la pantalla
 
-Windows + L bloquea el ordenador, según Microsoft; en Mac, Control + Comando + Q bloquea la pantalla, según Apple. Hazlo cada vez que te levantes en el trabajo o en un espacio compartido. Es un gesto de seguridad que cuesta un segundo.
+Windows + L bloquea el ordenador, según Microsoft; en Mac, Control + Comando + Q bloquea la pantalla, según Apple. Hazlo cada vez que te levantes en el trabajo o en un espacio compartido. Es un [gesto de seguridad](/dia-a-dia/mejorar-privacidad-movil-10-minutos) que cuesta un segundo.
 
 ### 10. Búsqueda del sistema
 

@@ -69,7 +69,7 @@ Revisa de paso las actualizaciones de las apps, sobre todo la de bancos, correo 
 
 ## Minuto 9-10: localizar tu móvil si lo pierdes
 
-**Android.** Google llama a la función Localizador en la ayuda que hemos consultado (en otras versiones se conoce como Encuentra mi dispositivo). Para que funcione, el móvil debe tener una cuenta de Google iniciada, la ubicación activada y el Localizador activado en Ajustes > Seguridad. Con él puedes hacerlo sonar, localizarlo, bloquearlo y borrar sus datos. Google recomienda tener códigos de respaldo de la verificación en dos pasos, por si el código de verificación llega al móvil perdido.
+**Android.** Google llama a la función Localizador en la ayuda que hemos consultado (en otras versiones se conoce como Encuentra mi dispositivo). Para que funcione, el móvil debe tener una cuenta de Google iniciada, la ubicación activada y el Localizador activado en Ajustes > Seguridad. Con él puedes hacerlo sonar, localizarlo, bloquearlo y borrar sus datos. Google recomienda tener códigos de respaldo de la [verificación en dos pasos](/negocios/proteger-cuentas-contrasenas-verificacion-dos-pasos), por si el código de verificación llega al móvil perdido.
 
 **iPhone.** En Ajustes > [tu nombre] > Encontrar, activa Buscar mi iPhone. Apple ofrece además activar la búsqueda sin conexión, que permite localizar el equipo mediante Bluetooth cuando no tiene conexión, y enviar la última ubicación cuando queda poca batería.
 

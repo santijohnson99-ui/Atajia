@@ -17,7 +17,7 @@ Lo habitual es una petición de presupuesto enterrada entre newsletters o un "¿
 "Cero" no significa que nunca haya correos, sino que al terminar cada sesión de revisión no queda nada sin decidir. Cada mensaje recibe una de estas cuatro respuestas:
 
 1. **Responder ya**, si te lleva menos de dos minutos.
-2. **Aplazar con fecha**, si necesita trabajo: lo etiquetas como pendiente y lo pasas a tu agenda o lista de tareas con un día concreto.
+2. **Aplazar con fecha**, si necesita trabajo: lo etiquetas como pendiente y lo pasas a tu agenda o [lista de tareas](/negocios/herramientas-gratuitas-gestionar-proyectos-tareas-solitario) con un día concreto.
 3. **Esperar respuesta de otro**, con una etiqueta propia para saber a quién le debes un recordatorio.
 4. **Archivar**, si es informativo o ya está resuelto.
 
@@ -47,7 +47,7 @@ Outlook trabaja con carpetas tradicionales: un mensaje está en una sola carpeta
 
 ## Filtros y reglas: que el correo se ordene solo
 
-Automatizar la entrada es lo que más tiempo ahorra, y es sencillo.
+[Automatizar la entrada](/negocios/tareas-autonomo-automatizar-ia) es lo que más tiempo ahorra, y es sencillo.
 
 ### Filtros en Gmail
 
@@ -78,7 +78,7 @@ Cuidado con los filtros demasiado amplios: una regla que archiva todo lo que con
 
 Las preguntas se repiten: tarifas, plazos, qué necesitas para empezar, cómo se factura. Redactar una vez la respuesta y adaptarla ahorra tiempo y mejora la coherencia.
 
-En Outlook, la ayuda oficial describe una función de plantillas de correo (disponible con determinadas suscripciones de Microsoft 365): redactas el mensaje, usas Plantilla y "Guardar correo como plantilla", y después las localizas en Configuración, en "Plantillas de correo". Existe también el complemento "My Templates" para fragmentos de texto breves y sin formato, que puede no estar disponible si tu organización desactiva los complementos.
+En Outlook, la ayuda oficial describe una función de [plantillas de correo](/negocios/plantillas-correo-clientes-10-casos-reales) (disponible con determinadas suscripciones de Microsoft 365): redactas el mensaje, usas Plantilla y "Guardar correo como plantilla", y después las localizas en Configuración, en "Plantillas de correo". Existe también el complemento "My Templates" para fragmentos de texto breves y sin formato, que puede no estar disponible si tu organización desactiva los complementos.
 
 En Gmail, las plantillas existen como función propia, pero su ubicación en los menús ha cambiado con el tiempo, así que busca "plantillas" en la ayuda de Google para ver los pasos vigentes en tu cuenta. Como alternativa neutra, guarda los textos tipo en un documento propio y copia y pega.
 

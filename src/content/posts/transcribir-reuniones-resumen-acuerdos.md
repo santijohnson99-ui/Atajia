@@ -56,7 +56,7 @@ Reglas prácticas:
 ## Paso 4: del texto al resumen, con IA y revisión humana
 
 1. **Corrige la transcripción.** Revisa nombres propios, cifras y fechas, donde más se equivocan estas herramientas.
-2. **Pide el resumen con estructura.** Por ejemplo: "Con este texto anonimizado, extrae las decisiones, las tareas con responsable y fecha, y los temas abiertos. No inventes datos; si falta información, escribe 'sin definir'".
+2. **[Pide el resumen con estructura](/dia-a-dia/como-escribir-buenos-prompts).** Por ejemplo: "Con este texto anonimizado, extrae las decisiones, las tareas con responsable y fecha, y los temas abiertos. No inventes datos; si falta información, escribe 'sin definir'".
 3. **Contrasta con tus apuntes.** Cada acuerdo y cada fecha del resumen tiene que corresponderse con lo que se dijo.
 4. **Envía el acta a los asistentes** en las 24 horas siguientes y pídeles que avisen de errores.
 

@@ -48,7 +48,7 @@ La combinación más sencilla: copia automática del ordenador a un disco extern
 
 ### Sincronizar no es lo mismo que copiar
 
-Una carpeta sincronizada replica también los borrados y los cambios erróneos. Una copia de seguridad propiamente dicha conserva versiones pasadas. Si sincronizas, comprueba si el servicio permite recuperar archivos borrados y durante cuánto tiempo.
+Una carpeta sincronizada replica también los borrados y los cambios erróneos. Una copia de seguridad propiamente dicha conserva versiones pasadas. Si sincronizas, comprueba si el servicio permite [recuperar archivos borrados](/dia-a-dia/como-recuperar-archivos-borrados-windows-mac-movil) y durante cuánto tiempo.
 
 ## Tipos de copia en lenguaje llano
 
@@ -66,7 +66,7 @@ Cifrar una copia significa que, sin la contraseña o clave, el contenido es ileg
 
 Dos precauciones:
 
-1. **Guarda la clave o contraseña de forma segura y separada**, por ejemplo en un gestor de contraseñas o en papel guardado en un sitio seguro. Si pierdes la clave, perderás también la copia.
+1. **Guarda la clave o contraseña de forma segura y separada**, por ejemplo en un [gestor de contraseñas](/dia-a-dia/como-usar-un-gestor-de-contrasenas-guia-paso-a-paso) o en papel guardado en un sitio seguro. Si pierdes la clave, perderás también la copia.
 2. **No cifres sin haber probado a restaurar.** Comprueba que sabes abrir una copia cifrada antes de depender de ella.
 
 ## Comprueba que puedes restaurar

@@ -1,5 +1,6 @@
 ---
 title: "Cómo pasar fotos y archivos del móvil al ordenador de 5 formas"
+seoTitle: "Cómo pasar fotos del móvil al ordenador: 5 formas"
 description: "Cinco maneras de pasar fotos y archivos del móvil al ordenador: cable USB, nube, Quick Share y Bluetooth, AirDrop y apps. Para Android, iPhone, Windows y Mac."
 section: dia-a-dia
 pubDate: 2026-12-07
@@ -52,7 +53,7 @@ Subes los archivos desde el móvil y los descargas desde el ordenador con el nav
 - **Google:** la ayuda de Android indica que puedes subir archivos a Google Drive o Google Fotos y acceder a ellos desde el ordenador con tu cuenta de Google.
 - **iCloud:** con Fotos de iCloud activado, tus fotos se sincronizan automáticamente con tu Mac y se pueden ver desde otros dispositivos con la misma cuenta. Apple aclara que, si Fotos de iCloud está activo, el import por cable solo es necesario en casos concretos (por ejemplo, si lo tienes desactivado o te has quedado sin espacio en iCloud).
 
-Ventajas: es cómodo y sirve de copia de seguridad. Inconvenientes: depende de tu conexión, ocupa el espacio de tu cuenta y, si borras en un sitio, puedes borrar en todos; revisa cómo funciona tu servicio antes de limpiar.
+Ventajas: es cómodo y sirve de [copia de seguridad](/negocios/copias-de-seguridad-autonomos-guia-sencilla). Inconvenientes: depende de tu conexión, ocupa el espacio de tu cuenta y, si borras en un sitio, puedes borrar en todos; revisa cómo funciona tu servicio antes de limpiar.
 
 ## 3. Quick Share y Bluetooth
 

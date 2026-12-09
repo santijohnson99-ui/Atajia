@@ -8,7 +8,7 @@ draft: false
 
 Para resumir un PDF largo con IA sin perder lo importante, no se lo des entero y pidas "resúmelo". Divide el documento por capítulos o apartados, pide un resumen con una estructura fija (ideas clave, definiciones, datos y ejemplos), comprueba cada resumen contra el original y, solo al final, une las piezas en una versión corta. Así reduces los errores y te aseguras de que el resultado es tuyo, no una versión genérica del texto.
 
-Esta guía te explica ese método con prompts que puedes copiar, un ejemplo detallado y los fallos más habituales. Está pensada para apuntes, artículos académicos y temas de libro que tengas permiso para subir a una herramienta de IA.
+Esta guía te explica ese método con [prompts](/dia-a-dia/como-escribir-buenos-prompts) que puedes copiar, un ejemplo detallado y los fallos más habituales. Está pensada para apuntes, [artículos académicos](/estudiantes/como-traducir-y-entender-articulos-cientificos-en-ingles) y temas de libro que tengas permiso para subir a una herramienta de IA.
 
 ## Por qué un resumen automático puede fallar
 
@@ -18,7 +18,7 @@ Un asistente de IA no lee como tú. Procesa el texto que le llega y genera una r
 - **Texto frente a imágenes.** Según la ayuda de Claude consultada en diciembre de 2026, en PDFs de hasta 100 páginas analiza texto y elementos visuales (gráficos, imágenes), pero en PDFs más largos procesa solo el texto. Es decir, un gráfico clave en un documento largo puede quedar fuera. Estos límites cambian con el tiempo, así que revísalos en la ayuda de la herramienta que uses.
 - **PDFs escaneados.** Si el PDF es una foto de las páginas, no hay texto seleccionable y algunas herramientas lo leen mal o no lo leen. Prueba a seleccionar una frase con el ratón: si no puedes, probablemente es una imagen.
 
-La conclusión práctica es sencilla: trabaja con trozos manejables y comprueba lo que te devuelve.
+La conclusión práctica es sencilla: trabaja con trozos manejables y [comprueba lo que te devuelve](/estudiantes/como-detectar-cuando-la-ia-se-inventa-una-fuente).
 
 ## Paso 1: prepara el PDF
 

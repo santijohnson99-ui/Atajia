@@ -31,7 +31,7 @@ Qué debes saber, según Google:
 
 - Solo es seguro si la copia de seguridad está terminada. Si algo no se ha subido, no tendrá otra copia.
 - Las fotos siguen en tu biblioteca de Google Fotos y puedes verlas en la app o en la web, pero ya no aparecerán en la galería del teléfono ni sin conexión.
-- Una foto que no esté ni en la galería ni en la papelera de Google Fotos no se puede recuperar.
+- Una foto que no esté ni en la galería ni en la [papelera de Google Fotos](/dia-a-dia/como-recuperar-archivos-borrados-windows-mac-movil) no se puede recuperar.
 
 ### Si usas iCloud en un iPhone
 
@@ -68,7 +68,7 @@ En iPhone, Apple indica que parte de los datos temporales no aparece en los tota
 
 ### Descargas y archivos sueltos
 
-Revisa la carpeta de descargas, los PDF, los vídeos descargados de plataformas y la música sin conexión. Google menciona la posibilidad de mover archivos a un ordenador por USB si quieres conservarlos.
+Revisa la carpeta de descargas, los PDF, los vídeos descargados de plataformas y la música sin conexión. Google menciona la posibilidad de [mover archivos a un ordenador por USB](/dia-a-dia/como-pasar-fotos-y-archivos-del-movil-al-ordenador) si quieres conservarlos.
 
 ### Mensajería: el gran olvidado
 

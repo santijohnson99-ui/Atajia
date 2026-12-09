@@ -6,7 +6,7 @@ pubDate: 2026-12-07
 draft: false
 ---
 
-Sí, muchas veces se puede recuperar un archivo borrado, pero casi siempre gracias a algo que ya existía antes del borrado: la papelera, una copia de seguridad o una versión guardada en la nube. Si no hay nada de eso, los programas de recuperación pueden funcionar en algunos casos, sin garantías, y cuanto menos uses el dispositivo después del borrado, mejores son las opciones. Esta guía te explica el orden lógico para intentarlo en Windows, Mac, iPhone y Android sin empeorar la situación.
+Sí, muchas veces se puede recuperar un archivo borrado, pero casi siempre gracias a algo que ya existía antes del borrado: la papelera, [una copia de seguridad](/negocios/copias-de-seguridad-autonomos-guia-sencilla) o una versión guardada en la nube. Si no hay nada de eso, los programas de recuperación pueden funcionar en algunos casos, sin garantías, y cuanto menos uses el dispositivo después del borrado, mejores son las opciones. Esta guía te explica el orden lógico para intentarlo en Windows, Mac, iPhone y Android sin empeorar la situación.
 
 ## Primero, no toques nada más
 

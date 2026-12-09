@@ -1,12 +1,13 @@
 ---
 title: "Proteger tus cuentas: contraseñas seguras y verificación en dos pasos"
+seoTitle: "Contraseñas seguras y verificación en dos pasos"
 description: "Frases de paso, gestor de contraseñas, 2FA con app o llave de seguridad y passkeys: qué recomiendan INCIBE y NIST y cómo activarlo en Google y Microsoft."
 section: negocios
 pubDate: 2026-12-07
 draft: false
 ---
 
-Para proteger tus cuentas de trabajo necesitas tres cosas: una contraseña larga y única para cada servicio (mejor una frase de paso que una palabra rara con símbolos), un gestor de contraseñas que las recuerde por ti y una verificación en dos pasos activada, preferiblemente con una aplicación autenticadora, una llave de seguridad o una passkey antes que con SMS. Con eso cubres la mayoría de los ataques habituales contra autónomos y pequeños negocios: contraseñas reutilizadas, filtradas o robadas mediante engaño. Esta guía te explica qué recomiendan las fuentes oficiales y cómo activarlo en Google y Microsoft.
+Para proteger tus cuentas de trabajo necesitas tres cosas: una contraseña larga y única para cada servicio (mejor una frase de paso que una palabra rara con símbolos), un [gestor de contraseñas](/dia-a-dia/como-usar-un-gestor-de-contrasenas-guia-paso-a-paso) que las recuerde por ti y una verificación en dos pasos activada, preferiblemente con una aplicación autenticadora, una llave de seguridad o una passkey antes que con SMS. Con eso cubres la mayoría de los ataques habituales contra autónomos y pequeños negocios: contraseñas reutilizadas, filtradas o robadas mediante engaño. Esta guía te explica qué recomiendan las fuentes oficiales y cómo activarlo en Google y Microsoft.
 
 ## Qué dicen ahora las recomendaciones
 
@@ -42,7 +43,7 @@ Los navegadores también incluyen gestores. Valen más que repetir contraseñas,
 
 ## Verificación en dos pasos: qué método elegir
 
-La verificación en dos pasos (2FA) exige una segunda prueba además de la contraseña. Aunque alguien consiga tu clave, por ejemplo mediante un correo de phishing, no podrá entrar sin ese segundo elemento. Los métodos, de más a menos recomendable:
+La verificación en dos pasos (2FA) exige una segunda prueba además de la contraseña. Aunque alguien consiga tu clave, por ejemplo mediante un [correo de phishing](/dia-a-dia/como-detectar-correo-sms-fraudulento-phishing), no podrá entrar sin ese segundo elemento. Los métodos, de más a menos recomendable:
 
 | Método | Lo que dicen las fuentes |
 |---|---|

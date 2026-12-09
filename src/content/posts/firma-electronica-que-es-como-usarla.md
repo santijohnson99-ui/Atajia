@@ -49,7 +49,7 @@ Según la sede electrónica de la FNMT, el proceso del certificado de software t
 1. **Configuración previa:** instala el software que indica la propia sede.
 2. **Solicitud por internet:** rellenas la petición en la web y recibes por correo un código de solicitud, imprescindible para los pasos siguientes.
 3. **Acreditación de identidad:** acudes con tu código a una oficina de acreditación. Algunas, como las de la Agencia Tributaria o la Seguridad Social, exigen cita previa. La sede ofrece un buscador de oficinas.
-4. **Descarga:** aproximadamente una hora después de acreditarte, descargas e instalas el certificado con tu código. La FNMT recomienda hacer una copia de seguridad.
+4. **Descarga:** aproximadamente una hora después de acreditarte, descargas e instalas el certificado con tu código. La FNMT recomienda hacer una [copia de seguridad](/negocios/copias-de-seguridad-autonomos-guia-sencilla).
 
 Según la Administración y la FNMT, existen otras vías: con el DNIe desde casa y por videoidentificación. Esta última puede no estar disponible para todos los usuarios o estar en fase de pruebas, así que comprueba en la sede si puedes usarla.
 

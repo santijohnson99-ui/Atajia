@@ -1,12 +1,13 @@
 ---
 title: "Cómo comparar herramientas de IA gratuitas: qué sirve para qué"
+seoTitle: "Herramientas de IA gratuitas: qué sirve para qué"
 description: "Criterios para elegir entre ChatGPT, Gemini, Claude, Copilot y otras IA gratis según la tarea, con tabla comparativa y qué datos no deberías compartir."
 section: dia-a-dia
 pubDate: 2026-12-07
 draft: false
 ---
 
-No existe una IA gratuita que sea la mejor para todo. Lo sensato es elegir según la tarea (conversar y redactar, buscar información, crear imágenes, transcribir o traducir) y comparar cuatro criterios: privacidad, límites de uso, calidad en español y funciones incluidas en el plan gratis. Esta guía te da un método para decidir y una tabla orientativa basada en lo que dicen las webs oficiales de cada servicio a diciembre de 2026. Ten presente que estos servicios cambian a menudo: los planes, los límites y los nombres de los modelos se modifican con frecuencia, así que trata cualquier comparativa, incluida esta, como una foto fija.
+No existe una IA gratuita que sea la mejor para todo. Lo sensato es elegir según la tarea (conversar y redactar, buscar información, crear imágenes, [transcribir](/negocios/transcribir-reuniones-resumen-acuerdos) o traducir) y comparar cuatro criterios: privacidad, límites de uso, calidad en español y funciones incluidas en el plan gratis. Esta guía te da un método para decidir y una tabla orientativa basada en lo que dicen las webs oficiales de cada servicio a diciembre de 2026. Ten presente que estos servicios cambian a menudo: los planes, los límites y los nombres de los modelos se modifican con frecuencia, así que trata cualquier comparativa, incluida esta, como una foto fija.
 
 ## Los cuatro criterios para comparar
 
@@ -25,7 +26,7 @@ Los planes gratuitos suelen tener topes que no siempre se explican con números:
 
 ### 3. Calidad y funciones
 
-Lo importante no es el ranking de moda, sino si la herramienta hace bien lo que tú necesitas: redactar en español de España, resumir un PDF, buscar con fuentes, generar imágenes o trabajar con audio. Lo más fiable es probar tu propia tarea en dos o tres herramientas y comparar resultados.
+Lo importante no es el ranking de moda, sino si la herramienta hace bien lo que tú necesitas: redactar en español de España, [resumir un PDF](/estudiantes/resumir-pdf-largo-con-ia), buscar con fuentes, generar imágenes o trabajar con audio. Lo más fiable es probar tu propia tarea en dos o tres herramientas y comparar resultados.
 
 ### 4. Idioma
 
@@ -75,7 +76,7 @@ Supón que tienes una grabación de 20 minutos de una reunión de la comunidad d
 
 ## Aviso sobre datos personales
 
-La Agencia Española de Protección de Datos recomienda no compartir con herramientas de IA datos personales como nombre completo, dirección, teléfono o DNI/NIE, ni información sensible como datos médicos, financieros o contractuales, y propone describir casos ficticios. También advierte de no usar imágenes de otras personas, en especial de menores, para generar contenido. El INCIBE añade medidas prácticas: desactivar el uso de tus datos para entrenar modelos si es posible, revisar y borrar el historial, conceder solo los permisos necesarios, proteger la cuenta con contraseña robusta y doble factor, y revisar la configuración de vez en cuando. Y recuerda que borrar el historial no garantiza que el proveedor elimine los datos de todos sus sistemas.
+La Agencia Española de Protección de Datos recomienda no compartir con herramientas de IA datos personales como nombre completo, dirección, teléfono o DNI/NIE, ni información sensible como datos médicos, financieros o contractuales, y propone describir casos ficticios. También advierte de no usar imágenes de otras personas, en especial de menores, para generar contenido. El INCIBE añade medidas prácticas: desactivar el uso de tus datos para entrenar modelos si es posible, revisar y borrar el historial, conceder solo los permisos necesarios, proteger la cuenta con contraseña robusta y [doble factor](/negocios/proteger-cuentas-contrasenas-verificacion-dos-pasos), y revisar la configuración de vez en cuando. Y recuerda que borrar el historial no garantiza que el proveedor elimine los datos de todos sus sistemas.
 
 ## Errores comunes
 

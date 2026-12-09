@@ -1,12 +1,13 @@
 ---
 title: "Cómo hacer una presentación en 20 minutos con herramientas gratuitas"
+seoTitle: "Cómo hacer una presentación en 20 minutos gratis"
 description: "Método paso a paso para preparar una presentación en 20 minutos con PowerPoint online, Google Slides, Canva o LibreOffice Impress, usando la IA para el esquema."
 section: estudiantes
 pubDate: 2026-12-07
 draft: false
 ---
 
-Sí se puede preparar una presentación decente en 20 minutos, siempre que dejes de empezar por el diseño. El orden que funciona es este: primero decides qué quieres que recuerde tu público, después montas el esquema (aquí la IA puede ahorrarte tiempo), luego pasas el contenido a diapositivas sencillas y, al final, dedicas unos minutos a repasar y ensayar. Cualquiera de las cuatro herramientas gratuitas que verás aquí sirve; lo que marca la diferencia es el método.
+Sí se puede preparar una presentación decente en 20 minutos, siempre que dejes de empezar por el diseño. El orden que funciona es este: primero decides qué quieres que recuerde tu público, después montas el [esquema](/estudiantes/mapas-conceptuales-y-esquemas-herramientas-gratuitas) (aquí la IA puede ahorrarte tiempo), luego pasas el contenido a diapositivas sencillas y, al final, dedicas unos minutos a repasar y ensayar. Cualquiera de las cuatro herramientas gratuitas que verás aquí sirve; lo que marca la diferencia es el método.
 
 ## El plan de 20 minutos
 

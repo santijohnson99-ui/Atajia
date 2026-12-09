@@ -11,7 +11,7 @@ Blog en español (España) monetizado con Google AdSense. Lo opera Claude con re
 - Correo: Cloudflare Email Routing, hola@atajia.es reenvía a la cuenta Gmail del dueño (destino verificado). MX, SPF y DKIM publicados; catch-all desactivado. Sin DMARC todavía.
 - Publicación programada: `.github/workflows/deploy.yml` se ejecuta cada día a las 05:00 UTC y hace POST al Deploy Hook `github-cron-diario` del proyecto, guardado en el secreto de GitHub `CF_DEPLOY_HOOK` (probado a mano el 7 dic 2026: funciona). También se puede lanzar a mano desde la pestaña Actions.
 - Google Search Console: propiedad de dominio verificada (registro TXT en DNS) y sitemap enviado: https://atajia.es/sitemap-index.xml
-- 30 artículos publicados (todos `draft: false`, revisados y aprobados por el dueño).
+- 30 artículos publicados (todos `draft: false`, revisados y aprobados por el dueño). 3 más aprobados y programados: modo estudio de ChatGPT (9 dic), reclamar al banco el dinero de un fraude (11 dic) y deducir suscripciones de IA siendo autónomo (14 dic).
 - AdSense: solicitud iniciada el 9 dic 2026. ID de editor `ca-pub-8256520147114889` en `src/consts.ts`, `public/ads.txt` y etiqueta meta `google-adsense-account` en `Base.astro` (para verificar el sitio). Pendiente: verificación y revisión de Google; luego aviso de cookies certificado por Google (CMP).
 
 ## Decisiones tomadas
@@ -24,10 +24,11 @@ Blog en español (España) monetizado con Google AdSense. Lo opera Claude con re
 ## Stack
 Astro 5 estático: content collections (glob loader + zod), @astrojs/sitemap, @astrojs/rss. Artículos en `src/content/posts/*.md`.
 
-Frontmatter: `title`, `description` (máx. 170 caracteres), `section` (estudiantes | negocios | dia-a-dia), `pubDate`, `updatedDate?`, `draft` (por defecto true).
+Frontmatter: `title`, `seoTitle?` (máx. 60; título para Google si `title` pasa de 60), `description` (máx. 170 caracteres), `section` (estudiantes | negocios | dia-a-dia), `pubDate`, `updatedDate?`, `draft` (por defecto true).
+URLs sin barra final: `build.format: 'file'` en `astro.config.mjs` (Cloudflare Pages sirve `/seccion/slug` con 200; no cambiarlo o volverán las redirecciones 308). Cada artículo nuevo debe llevar 2-4 enlaces internos en el texto a guías relacionadas.
 `getPublished()` (src/lib/posts.ts) muestra solo `!draft && pubDate <= ahora`. Una fecha futura programa la publicación; el workflow diario reconstruye la web para que salga ese día.
 
-Archivos clave: `src/consts.ts` (SITE y SECTIONS), `src/content.config.ts`, `src/layouts/Base.astro`, `src/components/CookieBanner.astro` (carga el script de AdSense solo tras consentimiento y si `adsenseId` está definido), páginas legales (privacidad, cookies, aviso-legal), `public/robots.txt`, `public/ads.txt`.
+Archivos clave: `src/consts.ts` (SITE, SECTIONS con colores, y FEATURED/QUICK: guías elegidas para la portada), `src/components/Search.astro` (buscador; índice en `src/pages/buscar.json.ts`), `src/components/GuideCard.astro`, `src/content.config.ts`, `src/layouts/Base.astro`, `src/components/CookieBanner.astro` (carga el script de AdSense solo tras consentimiento y si `adsenseId` está definido), páginas legales (privacidad, cookies, aviso-legal), `public/robots.txt`, `public/ads.txt`.
 `CALENDARIO_CONTENIDO.md` lista los 30 temas.
 
 ## Estándar de calidad de los artículos (importante para AdSense)
@@ -37,6 +38,12 @@ Google penaliza el contenido de IA producido en masa y de poco valor. Cada artí
 - Datos y precios actuales comprobados en fuentes oficiales (las herramientas de IA cambian rápido).
 - Revisión y aprobación del dueño antes de poner `draft: false`.
 - Ritmo sostenible: 2-3 artículos nuevos por semana, no volcados masivos.
+
+## Automatizaciones
+- `npm run check` (`scripts/check-posts.mjs`): revisa palabras, descripción, secciones obligatorias, enlaces de Fuentes y enlaces internos. `npm run check -- <archivo>` para uno solo. Avisa (nota) si hay menos de 2 o más de 4 enlaces internos.
+- Skill del proyecto `nuevo-articulo` (`.claude/skills/nuevo-articulo/SKILL.md`): proceso completo para redactar una guía y dejarla en `draft: true`.
+- Hook en `.claude/settings.json`: antes de cualquier `git push`, ejecuta `npm run build` y bloquea la subida si falla.
+- `.github/workflows/enlaces.yml`: cada lunes revisa los enlaces externos de los artículos y abre un issue en GitHub si alguno falla (acepta 403/429, que suelen ser bloqueos a robots).
 
 ## Pendientes (por orden de prioridad)
 1. Solicitar AdSense cuando Search Console muestre páginas indexadas (pasos de datos personales y bancarios los hace el dueño). Después poner el ID de editor en `adsenseId` (`src/consts.ts`) y en `public/ads.txt`.

@@ -1,5 +1,6 @@
 ---
 title: "Cómo detectar un correo o SMS fraudulento (phishing) y qué hacer"
+seoTitle: "Cómo detectar un correo o SMS fraudulento (phishing)"
 description: "Reconoce las señales de un phishing por correo o SMS, qué hacer si ya has pulsado el enlace y dónde pedir ayuda en España: INCIBE 017, policía y tu banco."
 section: dia-a-dia
 pubDate: 2026-12-07
@@ -52,7 +53,7 @@ Estos son tres modelos de engaño habituales. Los textos están inventados por n
 No te culpes: le pasa a mucha gente. Lo importante es la rapidez. Reuniendo lo que indica INCIBE en sus guías, estos son los pasos, por orden de prioridad:
 
 1. **Si diste datos de tarjeta o de banca, llama a tu banco ya.** Usa el teléfono de la web o la app oficial o el que figura en tu tarjeta, no el que aparezca en el mensaje. El banco puede intentar frenar operaciones y bloquear la tarjeta si hace falta.
-2. **Cambia las contraseñas** de la cuenta afectada y de cualquier otra donde uses la misma. Activa la verificación en dos pasos si el servicio la ofrece.
+2. **[Cambia las contraseñas](/dia-a-dia/como-usar-un-gestor-de-contrasenas-guia-paso-a-paso)** de la cuenta afectada y de cualquier otra donde uses la misma. Activa la [verificación en dos pasos](/negocios/proteger-cuentas-contrasenas-verificacion-dos-pasos) si el servicio la ofrece.
 3. **Pasa un antivirus actualizado** si abriste un adjunto o descargaste algo. Si el dispositivo te inspira desconfianza, desconéctalo de internet hasta revisarlo.
 4. **Guarda las pruebas antes de borrar nada:** capturas del SMS o del correo, el enlace, la fecha y la hora, y cualquier conversación posterior con el estafador.
 5. **Denuncia** (más abajo, a quién).

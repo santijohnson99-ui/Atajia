@@ -1,5 +1,6 @@
 ---
 title: "Plantillas de correo para clientes: 10 casos reales listos para copiar"
+seoTitle: "Plantillas de correo para clientes: 10 casos reales"
 description: "Diez plantillas de correo para autónomos: presupuesto, seguimiento, impago, rechazo, reseña y más, con precauciones de LSSI y RGPD y cómo adaptarlas con IA."
 section: negocios
 pubDate: 2026-12-07
@@ -158,10 +159,10 @@ Antes de enviar, haz siempre estas tres cosas:
 
 ## Cómo usar IA para adaptarlas sin perder el control
 
-Un asistente de IA sirve para ajustar el tono, acortar o traducir una plantilla. Dale instrucciones concretas, por ejemplo: "Reescribe esta plantilla con un tono más cercano, en menos de 90 palabras, para un cliente que lleva dos años trabajando conmigo". Algunas reglas de prudencia:
+Un asistente de IA sirve para ajustar el tono, acortar o traducir una plantilla. Dale [instrucciones concretas](/dia-a-dia/como-escribir-buenos-prompts), por ejemplo: "Reescribe esta plantilla con un tono más cercano, en menos de 90 palabras, para un cliente que lleva dos años trabajando conmigo". Algunas reglas de prudencia:
 
 - **No pegues datos personales reales.** La AEPD recomienda, en su decálogo sobre el uso de herramientas de IA, no compartir datos personales ni información confidencial de clientes, y describir un caso ficticio cuando necesites ayuda. Sustituye nombres, importes y datos por marcadores.
-- **Revisa siempre el resultado.** La IA puede inventar condiciones, plazos o promesas que tú no has hecho.
+- **Revisa siempre el resultado.** La IA puede [inventar condiciones](/estudiantes/como-detectar-cuando-la-ia-se-inventa-una-fuente), plazos o promesas que tú no has hecho.
 - **Conserva tu versión final.** Guarda el texto definitivo en tu carpeta de plantillas para reutilizarlo sin volver a la herramienta.
 
 ## Ejemplo práctico: de un presupuesto sin respuesta a un cobro ordenado

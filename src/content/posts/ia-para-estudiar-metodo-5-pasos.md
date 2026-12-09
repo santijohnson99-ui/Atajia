@@ -1,5 +1,6 @@
 ---
 title: "Cómo usar la IA para estudiar mejor (sin que haga el trabajo por ti): método en 5 pasos"
+seoTitle: "Cómo usar la IA para estudiar sin que haga el trabajo por ti"
 description: "Un método sencillo para usar ChatGPT, Gemini o Claude como tutor: resúmenes, preguntas de repaso y explicaciones, sin copiar ni dejar de aprender."
 section: estudiantes
 pubDate: 2026-12-07
@@ -15,7 +16,7 @@ Este método de cinco pasos sirve con cualquier asistente (ChatGPT, Gemini, Clau
 Antes de los pasos, conviene saber en qué se apoyan. La investigación sobre aprendizaje lleva décadas señalando dos hábitos muy rentables:
 
 - **Práctica de recuperación:** intentar recordar algo sin mirar, en lugar de releerlo. En un experimento clásico de Roediger y Karpicke (2006), los estudiantes que se hicieron pruebas de memoria recordaron mejor al cabo de dos días y de una semana que quienes volvieron a estudiar el texto, aunque estos últimos se sentían más seguros.
-- **Repaso espaciado:** repartir el estudio en varias sesiones en vez de concentrarlo la víspera. Una revisión amplia de técnicas de estudio (Dunlosky y colaboradores, 2013) valoró la práctica con pruebas y el estudio distribuido como las dos más útiles, y colocó el subrayado y la relectura entre las menos eficaces.
+- **[Repaso espaciado](/estudiantes/flashcards-con-ia-y-anki):** repartir el estudio en varias sesiones en vez de concentrarlo la víspera. Una revisión amplia de técnicas de estudio (Dunlosky y colaboradores, 2013) valoró la práctica con pruebas y el estudio distribuido como las dos más útiles, y colocó el subrayado y la relectura entre las menos eficaces.
 
 La IA encaja bien aquí porque fabrica preguntas al instante, las adapta a tu temario y no se cansa de repetirlas. Lo que no debe hacer es sustituir ese esfuerzo de recordar. Por eso los pasos 3 y 4 son el corazón del método.
 
@@ -29,7 +30,7 @@ Esa instrucción reduce las respuestas inventadas, aunque no las elimina: sigue 
 
 ## Paso 2: pídele un esquema, no un resumen eterno
 
-Un resumen largo se lee igual de mal que el original. Es mejor un esquema con las ideas principales y los conceptos clave, que además te sirve como mapa para el resto de pasos.
+Un resumen largo se lee igual de mal que el original. Es mejor [un esquema](/estudiantes/mapas-conceptuales-y-esquemas-herramientas-gratuitas) con las ideas principales y los conceptos clave, que además te sirve como mapa para el resto de pasos.
 
 > **Prompt reutilizable:** "Hazme un esquema con los 8-10 conceptos más importantes de estos apuntes y una frase que explique cada uno. Después, dime qué conceptos se relacionan entre sí."
 
@@ -52,7 +53,7 @@ Este es el paso que más resultado da. Estudiar es recordar, y recordar se entre
 
 > **Prompt reutilizable:** "Actúa como un profesor que me examina de [tema] con mis apuntes. Hazme 10 preguntas tipo test, una a una. Espera mi respuesta antes de pasar a la siguiente. Si fallo, explícame por qué y vuelve a preguntarme algo parecido más adelante. Al final, dime qué conceptos debo repasar."
 
-Si tu examen es de desarrollo, usa esta variante:
+Si [tu examen](/estudiantes/preparar-examen-en-7-dias) es de desarrollo, usa esta variante:
 
 > **Prompt reutilizable:** "Hazme una pregunta de desarrollo sobre [tema], como las de un examen universitario. Cuando responda, evalúa mi respuesta del 0 al 10, indica qué ideas clave me faltan y señala dónde he sido impreciso. No me des la respuesta modelo hasta que lo pida."
 

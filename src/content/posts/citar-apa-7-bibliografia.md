@@ -3,6 +3,7 @@ title: "Cómo citar y hacer bibliografía en formato APA 7 sin errores"
 description: "Guía práctica de APA 7.ª edición con ejemplos de libro, artículo y web, y cómo citar contenido de IA generativa según las pautas oficiales de APA."
 section: estudiantes
 pubDate: 2026-12-07
+updatedDate: 2026-12-07
 draft: false
 ---
 
@@ -14,6 +15,17 @@ Los ejemplos de esta guía siguen las pautas publicadas en apastyle.apa.org, la 
 
 - **En el texto**, entre paréntesis: (Autor, año). Si el nombre del autor forma parte de la frase, solo el año va entre paréntesis: Autor (año).
 - **En la lista de referencias**, la información completa para localizar la fuente. Todo lo que citas en el texto debe aparecer en la lista y viceversa.
+
+## Cuántos autores poner en la cita del texto
+
+La cita del texto cambia según el número de autores. Es uno de los cambios de la 7.ª edición respecto a la 6.ª:
+
+- **Uno o dos autores:** sus apellidos aparecen en todas las citas: (Luna, 2020) o (Salas y D'Agostino, 2020).
+- **Tres o más autores:** solo el primero seguido de "et al.", también en la primera cita: (Martin et al., 2020).
+- **Una organización con siglas:** la primera vez escribe el nombre completo con las siglas entre corchetes, (National Institute of Mental Health [NIMH], 2020), y después solo las siglas: (NIMH, 2020).
+- **Solo el año:** aunque la referencia lleve día y mes, en el texto va únicamente el año. Si la obra no tiene fecha, "s. f.".
+
+APA no usa "ibid.": si repites una cita, vuelve a poner autor y año.
 
 ## Libro
 
@@ -89,7 +101,7 @@ Si, además, usaste un asistente para revisar la redacción, indícalo en el tex
 - **Poner en cursiva lo que no toca**, o no ponerlo en lo que sí (título del libro, revista, volumen).
 - **Mayúsculas de título en inglés en todas las palabras.** En APA, el título de libro o artículo va en minúscula salvo la primera palabra y nombres propios.
 - **Mezclar formatos** (APA con otro estilo) por copiar de distintos generadores.
-- **Dejar que la IA genere las referencias sin comprobar** que existen realmente.
+- **Dejar que la IA genere las referencias sin comprobar** [que existen realmente](/estudiantes/como-detectar-cuando-la-ia-se-inventa-una-fuente).
 - **No citar el uso de IA** cuando tu centro lo exige.
 
 ## Preguntas frecuentes
@@ -114,6 +126,7 @@ Ayudan, pero se equivocan. Revísalos con la guía oficial.
 
 - [APA Style: cómo citar IA generativa (septiembre de 2025)](https://apastyle.apa.org/blog/cite-generative-ai-references)
 - [APA Style: ¿se permite usar IA? Políticas y divulgación](https://apastyle.apa.org/blog/cite-generative-ai-allowed)
+- [APA Style: sistema de citas autor-fecha](https://apastyle.apa.org/style-grammar-guidelines/citations/basic-principles/author-date)
 - [APA Style: referencias de libros](https://apastyle.apa.org/style-grammar-guidelines/references/examples/book-references)
 - [APA Style: referencias de artículos de revista](https://apastyle.apa.org/style-grammar-guidelines/references/examples/journal-article-references)
 - [APA Style: referencias de páginas web](https://apastyle.apa.org/style-grammar-guidelines/references/examples/webpage-website-references)

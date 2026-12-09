@@ -1,5 +1,6 @@
 ---
 title: "Cómo crear un calendario de contenidos para redes en una hora"
+seoTitle: "Calendario de contenidos para redes en una hora"
 description: "Método en seis pasos para planificar un mes de redes en 60 minutos: pilares, frecuencia realista, plantilla en hoja de cálculo, IA y publicidad en regla."
 section: negocios
 pubDate: 2026-12-07
@@ -27,7 +28,7 @@ Anota también:
 
 - **A quién te diriges** (tipo de cliente, qué problema tiene).
 - **En qué red está realmente ese público** y en cuál puedes mantener el ritmo. Mejor una o dos redes bien atendidas que cinco abandonadas.
-- **Qué acción buscas:** pedir cita, escribir un mensaje, visitar la web.
+- **Qué acción buscas:** pedir cita, escribir un mensaje, [visitar la web](/negocios/crear-web-sencilla-negocio-sin-programar).
 
 ## Paso 2: elige tus pilares de contenido (10 minutos)
 
@@ -70,7 +71,7 @@ Consejos para rellenarla rápido:
 
 ## Paso 5: usa la IA para ideas y borradores (10 minutos)
 
-La IA es útil para desbloquear ideas y producir primeros borradores, pero la voz y los hechos tienen que ser tuyos. Un prompt de partida:
+La IA es útil para desbloquear ideas y producir primeros borradores, pero la voz y los hechos tienen que ser tuyos. Un [prompt](/dia-a-dia/como-escribir-buenos-prompts) de partida:
 
 > Soy [profesión] en [ciudad] y mi público son [perfil]. Mis pilares son [lista]. Propón 12 ideas de publicaciones para el mes, distribuidas entre los pilares, con formato sugerido y una llamada a la acción. Evita afirmaciones sobre resultados garantizados y no inventes datos ni testimonios.
 

@@ -6,7 +6,7 @@ pubDate: 2026-12-07
 draft: false
 ---
 
-Un asistente de IA sirve muy bien para ordenar ideas: te propone un itinerario por días, un menú semanal con su lista de la compra o una comparación de opciones en segundos. Lo que no debes hacer es fiarte de él para datos que cambian, como horarios, precios, billetes o disponibilidad. La fórmula que funciona es esta: la IA hace el borrador, tú das los datos reales y compruebas lo importante en fuentes oficiales. Abajo tienes prompts completos que puedes copiar y adaptar.
+Un asistente de IA sirve muy bien para ordenar ideas: te propone un itinerario por días, un menú semanal con su lista de la compra o una comparación de opciones en segundos. Lo que no debes hacer es fiarte de él para datos que cambian, como horarios, precios, billetes o disponibilidad. La fórmula que funciona es esta: la IA hace el borrador, tú das los datos reales y compruebas lo importante en fuentes oficiales. Abajo tienes [prompts completos](/dia-a-dia/como-escribir-buenos-prompts) que puedes copiar y adaptar.
 
 ## Qué se le da bien y qué no
 
@@ -51,7 +51,7 @@ Ejemplo de prompt completo:
 
 > Actúa como un planificador de viajes. Quiero un itinerario de 3 días en Sevilla a mediados de abril para dos adultos que van en tren y se mueven a pie y en transporte público. Presupuesto medio para comidas y entradas. Nos gustan la historia y la gastronomía local, y no queremos madrugar: empezar a las 10:00. Haz una tabla por días con mañana, tarde y noche, agrupando los sitios por cercanía. Para cada actividad indica la duración orientativa. Marca con un asterisco todo lo que yo tenga que comprobar (horarios, reservas, precios) y no inventes horarios ni precios: si no estás seguro, dilo.
 
-Fíjate en las dos últimas frases: pides que marque lo verificable y que no invente. No elimina el riesgo, pero reduce los datos presentados con falsa seguridad.
+Fíjate en las dos últimas frases: pides que marque lo verificable y que no invente. No elimina el riesgo, pero reduce los [datos presentados con falsa seguridad](/estudiantes/como-detectar-cuando-la-ia-se-inventa-una-fuente).
 
 ### 3. Itera con peticiones concretas
 

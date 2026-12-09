@@ -1,0 +1,19 @@
+---
+// Tarjeta de guía. Toda la tarjeta es clicable (el enlace se estira con ::after),
+// pero solo el título es el enlace, para que el lector de pantalla lea algo corto.
+import { SECTIONS } from '../consts';
+import { readingTime, type Post } from '../lib/posts';
+import Icon from './Icon.astro';
+interface Props { post: Post; tag?: boolean; big?: boolean; level?: 'h2' | 'h3' }
+const { post, tag = true, big = false, level = 'h3' } = Astro.props;
+const s = SECTIONS[post.data.section];
+const H = level;
+---
+<article class:list={['card', { 'card-big': big }]} style={`--sec:${s.color};--tint:${s.tint}`}>
+  {tag && <span class="pill"><Icon name={post.data.section} size={15} />{s.short}</span>}
+  <H class="card-title"><a href={`/${post.data.section}/${post.id}`}>{post.data.title}</a></H>
+  <p class="card-desc">{post.data.description}</p>
+  <span class="card-meta"><Icon name="clock" size={15} />{readingTime(post)} min de lectura</span>
+  {big && <span class="card-go" aria-hidden="true">Leer la guía <Icon name="arrow" size={18} /></span>}
+  {big && <Icon name={post.data.section} size={180} class="card-art" />}
+</article>
