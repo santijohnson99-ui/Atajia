@@ -2,7 +2,7 @@
 
 Blog en español (España) monetizado con Google AdSense. Lo opera Claude con revisión humana del dueño. El objetivo es que requiera poca atención del dueño.
 
-## Estado actual (7 dic 2026)
+## Estado actual (9 dic 2026)
 - Web EN PRODUCCIÓN: https://atajia.es (www redirige a atajia.es con la Redirect Rule "Redirect from WWW to root" de Cloudflare, 301, conserva ruta y parámetros; http redirige a https).
 - Hosting: Cloudflare Pages, proyecto `atajia` (dominio interno https://atajia-web.pages.dev, porque se creó como `atajia-web` y luego se renombró; renombrar no cambia ese dominio). Tiene los dominios atajia.es y www.atajia.es. Despliegue automático al hacer push a `main`. El 7 dic 2026 sustituyó al proyecto original, que se quedó enlazado al repo borrado y se eliminó. Build `npm run build`, salida `dist`, directorio raíz vacío (la raíz del repo), NODE_VERSION=22.
 - Repo: github.com/santijohnson99-ui/Atajia (privado). El código está en la RAÍZ del repo. El 7 dic 2026 el dueño borró y volvió a crear el repo con este nombre para quitar la antigua subcarpeta `atajia/`; la app de GitHub "Cloudflare Workers and Pages" se reinstaló con acceso solo a este repo.
@@ -12,7 +12,7 @@ Blog en español (España) monetizado con Google AdSense. Lo opera Claude con re
 - Publicación programada: `.github/workflows/deploy.yml` se ejecuta cada día a las 05:00 UTC y hace POST al Deploy Hook `github-cron-diario` del proyecto, guardado en el secreto de GitHub `CF_DEPLOY_HOOK` (probado a mano el 7 dic 2026: funciona). También se puede lanzar a mano desde la pestaña Actions.
 - Google Search Console: propiedad de dominio verificada (registro TXT en DNS) y sitemap enviado: https://atajia.es/sitemap-index.xml
 - 30 artículos publicados (todos `draft: false`, revisados y aprobados por el dueño). 3 más aprobados y programados: modo estudio de ChatGPT (9 dic), reclamar al banco el dinero de un fraude (11 dic) y deducir suscripciones de IA siendo autónomo (14 dic).
-- AdSense: solicitud iniciada el 9 dic 2026. ID de editor `ca-pub-8256520147114889` en `src/consts.ts`, `public/ads.txt` y etiqueta meta `google-adsense-account` en `Base.astro` (para verificar el sitio). Pendiente: verificación y revisión de Google; luego aviso de cookies certificado por Google (CMP).
+- AdSense: SOLICITADO el 9 dic 2026 (sitio verificado con la etiqueta meta y revisión pedida). En espera de la revisión de Google (de días a 2-4 semanas; aviso por correo). ID de editor `ca-pub-8256520147114889` en `src/consts.ts`, `public/ads.txt` y etiqueta meta `google-adsense-account` en `Base.astro`. Mientras se revisa: no hacer cambios grandes en la web.
 
 ## Decisiones tomadas
 - Marca: Atajia. Autor público: "Redacción Atajia" (seudónimo). Idioma: español de España.
@@ -46,7 +46,7 @@ Google penaliza el contenido de IA producido en masa y de poco valor. Cada artí
 - `.github/workflows/enlaces.yml`: cada lunes revisa los enlaces externos de los artículos y abre un issue en GitHub si alguno falla (acepta 403/429, que suelen ser bloqueos a robots).
 
 ## Pendientes (por orden de prioridad)
-1. Solicitar AdSense cuando Search Console muestre páginas indexadas (pasos de datos personales y bancarios los hace el dueño). Después poner el ID de editor en `adsenseId` (`src/consts.ts`) y en `public/ads.txt`.
+1. Cuando AdSense apruebe el sitio: (a) el dueño crea el mensaje RGPD en AdSense > Privacidad y mensajes (CMP certificado por Google, obligatorio en el EEE) y Claude quita `CookieBanner.astro` para que no haya dos avisos, revisando también `cookies.astro` y `privacidad.astro`; (b) activar anuncios automáticos desde AdSense; (c) el dueño completa datos fiscales y bancarios en Pagos y verifica el PIN postal (llega al alcanzar unos 10 €). Si lo rechazan, corregir el motivo antes de volver a solicitar.
 2. Redactar 2-3 artículos nuevos por semana, con investigación y fuentes oficiales, para aprobación del dueño.
 3. Revisar con calma los enlaces de "Fuentes" de los 30 artículos (se comprobaron solo con WebFetch) y actualizar los de herramientas que cambien.
 4. Opcional: registro DMARC para el correo, enlaces internos entre artículos, imágenes propias/OG por artículo.
