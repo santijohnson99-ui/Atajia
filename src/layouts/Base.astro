@@ -35,6 +35,7 @@ const canonical = new URL(Astro.url.pathname, SITE.url).href;
     <meta name="twitter:card" content="summary" />
     {pubDate && <meta property="article:published_time" content={pubDate.toISOString()} />}
     {updatedDate && <meta property="article:modified_time" content={updatedDate.toISOString()} />}
+    {SITE.adsenseId && <meta name="google-adsense-account" content={SITE.adsenseId} />}
     <slot name="head" />
   </head>
   <body>

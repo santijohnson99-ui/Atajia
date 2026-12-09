@@ -8,7 +8,7 @@ export const SITE = {
   author: 'Redacción Atajia',
   email: 'hola@atajia.es',
   // Pega aquí tu ID de editor cuando AdSense te lo dé (formato: ca-pub-XXXXXXXXXXXXXXXX).
-  adsenseId: '',
+  adsenseId: 'ca-pub-8256520147114889',
 };
 
 export const SECTIONS = {

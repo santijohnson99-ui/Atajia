@@ -12,7 +12,7 @@ Blog en español (España) monetizado con Google AdSense. Lo opera Claude con re
 - Publicación programada: `.github/workflows/deploy.yml` se ejecuta cada día a las 05:00 UTC y hace POST al Deploy Hook `github-cron-diario` del proyecto, guardado en el secreto de GitHub `CF_DEPLOY_HOOK` (probado a mano el 7 dic 2026: funciona). También se puede lanzar a mano desde la pestaña Actions.
 - Google Search Console: propiedad de dominio verificada (registro TXT en DNS) y sitemap enviado: https://atajia.es/sitemap-index.xml
 - 30 artículos publicados (todos `draft: false`, revisados y aprobados por el dueño).
-- AdSense: NO solicitado todavía. `adsenseId` vacío en `src/consts.ts` y `ads.txt` con marcador.
+- AdSense: solicitud iniciada el 9 dic 2026. ID de editor `ca-pub-8256520147114889` en `src/consts.ts`, `public/ads.txt` y etiqueta meta `google-adsense-account` en `Base.astro` (para verificar el sitio). Pendiente: verificación y revisión de Google; luego aviso de cookies certificado por Google (CMP).
 
 ## Decisiones tomadas
 - Marca: Atajia. Autor público: "Redacción Atajia" (seudónimo). Idioma: español de España.
